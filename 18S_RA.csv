@@ -1,0 +1,806 @@
+﻿Domain,Clade,Phylum,Subphylum,Class,Order,Family,Genus,Species,Pond06,Pond07,Pond09,Pond10,Pond13,Pond14,Pond16,Pond17,Pond18
+Eukaryota,Amoebozoa,Discosea,Discosea X,Centramoebia,Acanthopodida,Acanthamoebidae,Acanthamoeba,Acanthamoeba sp.,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,Amoebozoa,Discosea,Discosea X,Centramoebia,Himatismenida,Cochliopodiidae,Cochliopodium,Cochliopodium sp.,0,0,0,0,0,0,1.19047619,0,0
+Eukaryota,Amoebozoa,Discosea,Discosea X,Flabellinia,Dactylopodida,Paramoebidae,Korotnevella,Korotnevella stella,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,Amoebozoa,Discosea,Discosea X,Flabellinia,Vannellida,Vannellidae,Vannella,Vannella simplex,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,Amoebozoa,Evosea,Eumycetozoa,Myxogastria Fuscisporidia,Physarida,Didymiidae,Didymium,Didymium sp.,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,Amoebozoa,Tubulinea,Tubulinea X,Elardia,Arcellinida,Sphaerothecina,Arcella,Arcella vulgaris,0,0.037707391,0,0,0.714285714,0.014078558,1.785714286,0,0
+Eukaryota,Amoebozoa,Tubulinea,Tubulinea X,Elardia,Euamoebida,LOS7N/I-lineage,Ptolemeba,Ptolemeba bulliensis,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,Amoebozoa,Tubulinea,Tubulinea X,Elardia,Euamoebida,Nolandellidae,Nolandellidae X,X sp.,0.028409091,0,0,0,0,0,0,0,0
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Chlorophyceae,Chaetopeltidales,Chaetopeltidaceae,Planophila,Planophila sp.,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Chlorophyceae,Chaetopeltidales,Chaetopeltidales X,Chaetopeltis,Chaetopeltis orbicularis,0,0,0,0,0,0,0,0,0.074887668
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Chlorophyceae,Chaetophorales,Chaetophorales X,Aphanochaete,Aphanochaete sp.,0,0,0,0,0,0.028157117,0,0,0
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Chlorophyceae,Chaetophorales,Chaetophorales X,Aphanochaete,Aphanochaete elegans,0,0,0,0,0,0,0,0,0.049925112
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Chlorophyceae,Chaetophorales,Chaetophorales X,Caespitella,Caespitella pascheri,0,0.075414781,0,0,0,0,0,0,0
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Chlorophyceae,Chaetophorales,Chaetophorales X,Chaetophora,Chaetophora draparnaldioides,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Chlorophyceae,Chaetophorales,Chaetophorales X,Stigeoclonium,Stigeoclonium aestivale,0,0.075414781,0,0,0,0,0,0,0
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Chlorophyceae,Chaetophorales,Chaetophorales X,Stigeoclonium,Stigeoclonium elongatum,0,0.037707391,0,0,0,0.014078558,0,0,0
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Chlorophyceae,Chaetophorales,Chaetophorales X,Stigeoclonium,Stigeoclonium sp.,0,0,0,0,0,0.014078558,0,0,0
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Chlorophyceae,Chlamydomonadales,Chlamydomonadales X,Cephalomonas,Cephalomonas granulata,0,0.037707391,0,0,0,0,0,0,0
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Chlorophyceae,Chlamydomonadales,Chlamydomonadales X,Chlamydomonadales XX,XX sp.,0,0.527903469,10.15625,0.187617261,0,0,0,1.633986928,2.271592611
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Chlorophyceae,Chlamydomonadales,Chlamydomonadales X,Chlamydomonas,Chlamydomonas sp.,0.028409091,0.60331825,0.78125,0,0.714285714,0.042235675,0,0,0.049925112
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Chlorophyceae,Chlamydomonadales,Chlamydomonadales X,Chlamydomonas,Chlamydomonas monadina,0,0.075414781,0,0,0,0,0,0,0.024962556
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Chlorophyceae,Chlamydomonadales,Chlamydomonadales X,Chlamydomonas,Chlamydomonas pseudomacrostigma,0,0,0,0,0,0.014078558,0,0,0
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Chlorophyceae,Chlamydomonadales,Chlamydomonadales X,Chlamydomonas,Chlamydomonas acidophila,0,0,0,0,0,0,0,0,0.049925112
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Chlorophyceae,Chlamydomonadales,Chlamydomonadales X,Chlamydomonas,Chlamydomonas pseudagloe,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Chlorophyceae,Chlamydomonadales,Chlamydomonadales X,Chlamydomonas,Chlamydomonas sphaeroides,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Chlorophyceae,Chlamydomonadales,Chlamydomonadales X,Chlamydopodium,Chlamydopodium vacuolatum,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Chlorophyceae,Chlamydomonadales,Chlamydomonadales X,Chlorochytrium,Chlorochytrium lemnae,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Chlorophyceae,Chlamydomonadales,Chlamydomonadales X,Chlorococcum,Chlorococcum sp.,0,0,0,0,0,0,0,0,0.099850225
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Chlorophyceae,Chlamydomonadales,Chlamydomonadales X,Chlorogonium,Chlorogonium capillatum,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Chlorophyceae,Chlamydomonadales,Chlamydomonadales X,Deasonia,Deasonia sp.,0,0,0,0,0,0.014078558,0,0,0
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Chlorophyceae,Chlamydomonadales,Chlamydomonadales X,Dunaliella,Dunaliella lateralis,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Chlorophyceae,Chlamydomonadales,Chlamydomonadales X,Hafniomonas,Hafniomonas sp.,0,0,0,0,0.714285714,0.014078558,0,0,0
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Chlorophyceae,Chlamydomonadales,Chlamydomonadales X,Hemiflagellochloris,Hemiflagellochloris kazakhstanica,0,0.075414781,0,0,0,0,0,0,0
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Chlorophyceae,Chlamydomonadales,Chlamydomonadales X,Lobocharacium,Lobocharacium coloradoense,0,0,0,0,0,0.014078558,0,0,0
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Chlorophyceae,Chlamydomonadales,Chlamydomonadales X,Neochlorosarcina,Neochlorosarcina negevensis,0,0,0,0,0,0.014078558,0,0,0
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Chlorophyceae,Chlamydomonadales,Chlamydomonadales X,Spongiococcum,Spongiococcum tetrasporum,0,0,0,0,0,0,0,0,0.124812781
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Chlorophyceae,Chlamydomonadales,Chlamydomonadales X,Tetracystis,Tetracystis aplanospora,0,0,0,0,0,0,0,0,0.049925112
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Chlorophyceae,Oedogoniales,Oedogoniales X,Oedocladium,Oedocladium prescottii,0,0,0,0,0,0.014078558,0,0,0
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Chlorophyceae,Oedogoniales,Oedogoniales X,Oedogonium,Oedogonium cardiacum,0,0.037707391,0,0,0,0.014078558,0,0,0
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Chlorophyceae,Oedogoniales,Oedogoniales X,Oedogonium,Oedogonium brevicingulatum,0,0,0,0,0,0.028157117,0,0,0
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Chlorophyceae,Oedogoniales,Oedogoniales X,Oedogonium,Oedogonium pakistanense,0,0,0,0,0,0.014078558,0,0,0
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Chlorophyceae,Oedogoniales,Oedogoniales X,Oedogonium,Oedogonium sp.,0,0,0,0,0,0.014078558,0,0,0
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Chlorophyceae,Sphaeropleales,Selenastraceae,Monoraphidium,Monoraphidium convolutum,0.113636364,0.037707391,0,0,0,0,0,0,0
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Chlorophyceae,Sphaeropleales,Selenastraceae,Monoraphidium,Monoraphidium sp.,0.085227273,0,0,0,0,0,0,0,0
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Chlorophyceae,Sphaeropleales,Selenastraceae,Monoraphidium,Monoraphidium terrestre,0.994318182,0,0,0,0,0,0,0,0
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Chlorophyceae,Sphaeropleales,Sphaeropleales X,Acutodesmus,Acutodesmus obliquus,0.028409091,0,0,0,0,0,0,0,0
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Chlorophyceae,Sphaeropleales,Sphaeropleales X,Ankistrodesmus,Ankistrodesmus fusiformis,0,0,0,0,0,0,0,0,0.074887668
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Chlorophyceae,Sphaeropleales,Sphaeropleales X,Ankyra,Ankyra judayi,0,0.037707391,0,0,0,0,0,0,0.923614578
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Chlorophyceae,Sphaeropleales,Sphaeropleales X,Ankyra,Ankyra lanceolata,0,0,0,0,0,0,0,0,0.049925112
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Chlorophyceae,Sphaeropleales,Sphaeropleales X,Bracteacoccus,Bracteacoccus minor,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Chlorophyceae,Sphaeropleales,Sphaeropleales X,Chromochloris,Chromochloris zofingiensis,0.056818182,0,0,0,0,0,0,0,0
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Chlorophyceae,Sphaeropleales,Sphaeropleales X,Coelastrella,Coelastrella aeroterrestrica,0,0,0,0,0,0.014078558,0,0,0
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Chlorophyceae,Sphaeropleales,Sphaeropleales X,Coelastrella,Coelastrella sp.,0,0,0,0,0,0.028157117,0,0,0
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Chlorophyceae,Sphaeropleales,Sphaeropleales X,Coelastrum,Coelastrum microporum,0,0,0,0,0,0.028157117,0,0,0
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Chlorophyceae,Sphaeropleales,Sphaeropleales X,Coelastrum,var. rugosum,0,0,0,0,0,0.028157117,0,0,0
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Chlorophyceae,Sphaeropleales,Sphaeropleales X,Desmodesmus,Desmodesmus armatus,0.340909091,0,0,0,0,0,0,0,0
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Chlorophyceae,Sphaeropleales,Sphaeropleales X,Desmodesmus,Desmodesmus costato,0.028409091,0,0,0,0,0,0,0,0
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Chlorophyceae,Sphaeropleales,Sphaeropleales X,Desmodesmus,Desmodesmus intermedius,0.028409091,0,0,0,0,0,0,0,0
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Chlorophyceae,Sphaeropleales,Sphaeropleales X,Desmodesmus,Desmodesmus subspicatus,0.028409091,0,0,0,0,0,0,0,0
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Chlorophyceae,Sphaeropleales,Sphaeropleales X,Desmodesmus,Desmodesmus communis,0,0,0,0,0,0.014078558,0,0,0.049925112
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Chlorophyceae,Sphaeropleales,Sphaeropleales X,Desmodesmus,Desmodesmus opoliensis,0,0,0,0,0,0.042235675,0,0,0
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Chlorophyceae,Sphaeropleales,Sphaeropleales X,Enallax,Enallax acutiformis,0,0,0,0,0,0.028157117,0,0,0
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Chlorophyceae,Sphaeropleales,Sphaeropleales X,Enallax,Enallax sp.,0,0,0,0,0,0.366042517,0,0,0
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Chlorophyceae,Sphaeropleales,Sphaeropleales X,Hydrodictyon,Hydrodictyon reticulatum,0,0,0,0,0,0.014078558,0,0,0
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Chlorophyceae,Sphaeropleales,Sphaeropleales X,Monactinus,Monactinus sturmii,0,0,0,0,0,0.014078558,0,0,0
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Chlorophyceae,Sphaeropleales,Sphaeropleales X,Mychonastes,Mychonastes jurisii,0.028409091,0,0,0,0,0.014078558,0,0,0
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Chlorophyceae,Sphaeropleales,Sphaeropleales X,Mychonastes,Mychonastes pusillus,0.028409091,0,0,0,0,0,0,0,0
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Chlorophyceae,Sphaeropleales,Sphaeropleales X,Mychonastes,Mychonastes rotundus,0.113636364,0,0,0,0,0.014078558,0,0,0
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Chlorophyceae,Sphaeropleales,Sphaeropleales X,Mychonastes,Mychonastes sp.,0.539772727,0,0,0,0,0.014078558,0,0,0
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Chlorophyceae,Sphaeropleales,Sphaeropleales X,Mychonastes,Mychonastes afer,0,0.075414781,0,0,0,0,0,0,0
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Chlorophyceae,Sphaeropleales,Sphaeropleales X,Neochloris,Neochloris sp.,0.028409091,0,0,0,0,0,0,0,0
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Chlorophyceae,Sphaeropleales,Sphaeropleales X,Pectinodesmus,Pectinodesmus pectinatus,0,0,0,0,0,0.1689427,0,0,0
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Chlorophyceae,Sphaeropleales,Sphaeropleales X,Pediastrum,Pediastrum boryanum,0.085227273,0,0,0,0,0,0,0,0
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Chlorophyceae,Sphaeropleales,Sphaeropleales X,Pediastrum,Pediastrum duplex,0,0,0,0,0,0.028157117,0,0,0.024962556
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Chlorophyceae,Sphaeropleales,Sphaeropleales X,Planktosphaeria,Planktosphaeria gelatinosa,0,0.113122172,0,0,0,0,0,0,0
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Chlorophyceae,Sphaeropleales,Sphaeropleales X,Pseudodidymocystis,Pseudodidymocystis planctonica,0,0.037707391,0,0,0,0,0,0,0
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Chlorophyceae,Sphaeropleales,Sphaeropleales X,Pseudomuriella,Pseudomuriella sp.,0.028409091,0,0,0,0,0,0,0,0
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Chlorophyceae,Sphaeropleales,Sphaeropleales X,Pseudopediastrum,Pseudopediastrum brevicorne,0.028409091,0,0,0,0,0,0,0,0
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Chlorophyceae,Sphaeropleales,Sphaeropleales X,Pseudopediastrum,Pseudopediastrum sp.,0,0,0,0,0,0.140785584,0,0,0.049925112
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Chlorophyceae,Sphaeropleales,Sphaeropleales X,Pseudopediastrum,Pseudopediastrum boryanum,0,0,0,0,0,0,0,0,0.074887668
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Chlorophyceae,Sphaeropleales,Sphaeropleales X,Radiococcus,Radiococcus sp.,0,0,0,0,0,0,0,0.326797386,0
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Chlorophyceae,Sphaeropleales,Sphaeropleales X,Scenedesmus,Scenedesmus parvus,0.028409091,0,0,0,0,0,0,0,0
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Chlorophyceae,Sphaeropleales,Sphaeropleales X,Scenedesmus,Scenedesmus sp.,0.028409091,0,0,0,0,0.070392792,0,0,0.024962556
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Chlorophyceae,Sphaeropleales,Sphaeropleales X,Scenedesmus,Scenedesmus arcuatus,0,0,0,0,0,0.014078558,0,0,0
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Chlorophyceae,Sphaeropleales,Sphaeropleales X,Sphaeroplea,Sphaeroplea robusta,0,0,0,0,0,0,0,0,0.748876685
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Chlorophyceae,Sphaeropleales,Sphaeropleales X,Sphaeropleales XX,XX sp.,0.3125,0.037707391,1.5625,0,0,0.126707025,0,0,5.292061907
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Chlorophyceae,Sphaeropleales,Sphaeropleales X,Tetraedron,Tetraedron caudatum,0,0,0,0,0,0.014078558,0,0,0
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Mamiellophyceae,Dolichomastigales,Crustomastigaceae,Crustomastigaceae-AB,Crustomastigaceae-AB sp.,0.028409091,0.037707391,0,0,0,0,0,0,0.074887668
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Mamiellophyceae,Monomastigales,Monomastigaceae,Monomastigaceae X,X sp.,0.028409091,6.900452489,0,0,0,4.843024074,0,0.326797386,0.049925112
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Mamiellophyceae,Monomastigales,Monomastigaceae,Monomastigaceae-A,Monomastigaceae-A sp.,0,0,0,0,0,0,0,5.555555556,0.049925112
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Mamiellophyceae,Monomastigales,Monomastigaceae,Monomastix,Monomastix minuta,0,0,0,0,0,0,0,0,0.149775337
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Pedinophyceae,Pedinomonadales,Pedinomonadaceae,Pedinomonas,Pedinomonas sp.,0.227272727,0,0,0,0,0,0,0,0
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Trebouxiophyceae,Chlorellales,Chlorellales X,Catena,Catena viridis,0.056818182,0,0,0,0,0,0,0,0
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Trebouxiophyceae,Chlorellales,Chlorellales X,Chlorella,Chlorella sp.,0.170454545,0,0,0,0,0.225256934,0,0,0.32451323
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Trebouxiophyceae,Chlorellales,Chlorellales X,Chlorella,Chlorella variabilis,0.056818182,0,0,0,0,0,0,0,0.024962556
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Trebouxiophyceae,Chlorellales,Chlorellales X,Chlorella,Chlorella miniata,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Trebouxiophyceae,Chlorellales,Chlorellales X,Chlorella,Chlorella sorokiniana,0,0,0,0,0,0,0,0,0.099850225
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Trebouxiophyceae,Chlorellales,Chlorellales X,Chlorellales XX,XX sp.,0.965909091,0.150829563,0,0,0,0.014078558,0,0,0
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Trebouxiophyceae,Chlorellales,Chlorellales X,Coronastrum,Coronastrum ellipsoideum,0.028409091,0,0,0,0,0,0,0,0
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Trebouxiophyceae,Chlorellales,Chlorellales X,Gloeotila,Gloeotila contorta,0.028409091,0,0,0,0,0,0,0,0
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Trebouxiophyceae,Chlorellales,Chlorellales X,Hindakia,Hindakia tetrachotoma,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Trebouxiophyceae,Chlorellales,Chlorellales X,Kalenjinia,Kalenjinia gelatinosa,0.028409091,0,0,0,0,0.014078558,0,0,0
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Trebouxiophyceae,Chlorellales,Chlorellales X,Meyerella,Meyerella planktonica,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Trebouxiophyceae,Chlorellales,Chlorellales X,Micractinium,Micractinium pusillum,0.085227273,0,0,0,0,0,0,0,0
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Trebouxiophyceae,Chlorellales,Chlorellales X,Micractinium,Micractinium sp.,0.028409091,0.113122172,0,0,0,0,0,0,0.024962556
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Trebouxiophyceae,Chlorellales,Chlorellales X,Micractinium,Micractinium conductrix,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Trebouxiophyceae,Chlorellales,Chlorellales X,Nannochloris,Nannochloris sp.,0.340909091,0,0,0,0,0.042235675,0,0,0.049925112
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Trebouxiophyceae,Chlorellales,Chlorellales X,Nannochloris,Nannochloris maculatum,0,0,0,0,0,0.014078558,0,0,0
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Trebouxiophyceae,Chlorellales,Chlorellales X,Picochlorum,Picochlorum atomus,0.056818182,0,0,0,0,0.028157117,0,0,0
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Trebouxiophyceae,Microthamniales,Microthamniales X,Trebouxia,Trebouxia sp.,0,0,0,0,0,0.014078558,0,0,0
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Trebouxiophyceae,Prasiolales,Prasiolales X,Koliella,Koliella sp.,0.028409091,0,0,0,0,0,0,0,0
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Trebouxiophyceae,Prasiolales,Prasiolales X,Koliella,Koliella spiculiformis,1.676136364,0.188536953,0,0,0,0.028157117,0,0,0
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Trebouxiophyceae,Prasiolales,Prasiolales X,Raphidonema,Raphidonema spiculiforme,0.397727273,0,0,0,0,0,0,0,0
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Trebouxiophyceae,Trebouxiophyceae X,Trebouxiophyceae XX,Botryococcus,Botryococcus braunii,0,0,0,0,0,0.014078558,0,0,0.024962556
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Trebouxiophyceae,Trebouxiophyceae X,Trebouxiophyceae XX,Choricystis,Choricystis parasitica,0.284090909,0.113122172,0,0,0,0,0,0,0
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Trebouxiophyceae,Trebouxiophyceae X,Trebouxiophyceae XX,Choricystis,Choricystis sp.,0.340909091,0,0,0,0,0,0,0,0.249625562
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Trebouxiophyceae,Trebouxiophyceae X,Trebouxiophyceae XX,Choricystis,Choricystis limnetica,0,0.037707391,0,0,0,0.028157117,0,0,0.049925112
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Trebouxiophyceae,Watanabea-Clade,Watanabea-Clade X,Apatococcus,Apatococcus lobatus,0,0.037707391,0,0,0,0.014078558,0,0,0
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Trebouxiophyceae,Watanabea-Clade,Watanabea-Clade X,Chloroidium,Chloroidium sp.,0,0,0,0,0,0.028157117,0,0,0
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Trebouxiophyceae,Watanabea-Clade,Watanabea-Clade X,Watanabea-Clade XX,XX sp.,0,0,0,0,0,0.014078558,0,0,0
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Ulvophyceae,Cladophorales,Cladophorales X,Cladophora,Cladophora sp.,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Ulvophyceae,Cladophorales,Cladophorales X,Cladophora,Cladophora vagabunda,0,0,0,0,0,0,0,0,0.049925112
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Ulvophyceae,Ulotrichales,Ulotrichales X,Hazenia,Hazenia mirabilis,0,0,0,0,0,0,0,0,0.074887668
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Ulvophyceae,Ulotrichales,Ulotrichales X,Pseudendoclonium,Pseudendoclonium basiliense,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,Archaeplastida,Chlorophyta,Chlorophyta X,Ulvophyceae,Ulotrichales,Ulotrichales X,Trichosarcina,Trichosarcina polymorpha,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,Archaeplastida,Rhodophyta,Rhodophyta X,Bangiophyceae,Cyanidiales,Cyanidiales X,Cyanidiales XX,XX sp.,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,Archaeplastida,Streptophyta,Streptophyta X,Embryophyceae,Embryophyceae X,Embryophyceae XX,Acorus,Acorus gramineus,0,0,0,0,0,0.042235675,0,0,0
+Eukaryota,Archaeplastida,Streptophyta,Streptophyta X,Embryophyceae,Embryophyceae X,Embryophyceae XX,Actaea,Actaea japonica,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,Archaeplastida,Streptophyta,Streptophyta X,Embryophyceae,Embryophyceae X,Embryophyceae XX,Actinanthella,Actinanthella menyharthii,0,0,0,0,0.714285714,0,0,0,0
+Eukaryota,Archaeplastida,Streptophyta,Streptophyta X,Embryophyceae,Embryophyceae X,Embryophyceae XX,Adenia,Adenia heterophylla,0,0,0,0,1.428571429,0,0,0,0
+Eukaryota,Archaeplastida,Streptophyta,Streptophyta X,Embryophyceae,Embryophyceae X,Embryophyceae XX,Aesculus,Aesculus pavia,0,0.037707391,0,0,0,0,0,0,0
+Eukaryota,Archaeplastida,Streptophyta,Streptophyta X,Embryophyceae,Embryophyceae X,Embryophyceae XX,Alnus,Alnus alnobetula,0,0.037707391,0,0,0,0,0,0,0
+Eukaryota,Archaeplastida,Streptophyta,Streptophyta X,Embryophyceae,Embryophyceae X,Embryophyceae XX,Betula,Betula pendula,0.028409091,0,0,0,0,0.014078558,0,0,0
+Eukaryota,Archaeplastida,Streptophyta,Streptophyta X,Embryophyceae,Embryophyceae X,Embryophyceae XX,Brachypodium,Brachypodium distachyon,0.028409091,0,0,0,0.714285714,0.014078558,0,0,0
+Eukaryota,Archaeplastida,Streptophyta,Streptophyta X,Embryophyceae,Embryophyceae X,Embryophyceae XX,Calluna,Calluna vulgaris,0,0,0,0,0,0,0,0,0.049925112
+Eukaryota,Archaeplastida,Streptophyta,Streptophyta X,Embryophyceae,Embryophyceae X,Embryophyceae XX,Canotia,Canotia holacantha,0,0,0,0,0,0,0,0,0.049925112
+Eukaryota,Archaeplastida,Streptophyta,Streptophyta X,Embryophyceae,Embryophyceae X,Embryophyceae XX,Choretrum,Choretrum pauciflorum,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,Archaeplastida,Streptophyta,Streptophyta X,Embryophyceae,Embryophyceae X,Embryophyceae XX,Citrus,Citrus erythrosa,0.028409091,0,0,0,0,0,0,0,0
+Eukaryota,Archaeplastida,Streptophyta,Streptophyta X,Embryophyceae,Embryophyceae X,Embryophyceae XX,Commiphora,Commiphora wightii,0,0,0,0,0,0,2.976190476,0,0
+Eukaryota,Archaeplastida,Streptophyta,Streptophyta X,Embryophyceae,Embryophyceae X,Embryophyceae XX,Connarus,Connarus championii,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,Archaeplastida,Streptophyta,Streptophyta X,Embryophyceae,Embryophyceae X,Embryophyceae XX,Coriaria,Coriaria arborea,0,0,0,0,0,0,0,0,0.099850225
+Eukaryota,Archaeplastida,Streptophyta,Streptophyta X,Embryophyceae,Embryophyceae X,Embryophyceae XX,Dipsacus,Dipsacus asperoides,0,0,0,0,0,0,0,0.326797386,0
+Eukaryota,Archaeplastida,Streptophyta,Streptophyta X,Embryophyceae,Embryophyceae X,Embryophyceae XX,Dysoxylum,Dysoxylum spectabile,0,0.377073906,0,0,0,0,0,0,0
+Eukaryota,Archaeplastida,Streptophyta,Streptophyta X,Embryophyceae,Embryophyceae X,Embryophyceae XX,Embryophyceae XXX,XXX sp.,0.284090909,1.546003017,1.5625,6.003752345,49.28571429,0.267492609,4.166666667,0.653594771,0.124812781
+Eukaryota,Archaeplastida,Streptophyta,Streptophyta X,Embryophyceae,Embryophyceae X,Embryophyceae XX,Fallopia,Fallopia multiflora,0,0,0,0,0,0,0,0,0.199700449
+Eukaryota,Archaeplastida,Streptophyta,Streptophyta X,Embryophyceae,Embryophyceae X,Embryophyceae XX,Flacourtia,Flacourtia jangomas,0,0,0,0,0,1.28114881,0,0,0
+Eukaryota,Archaeplastida,Streptophyta,Streptophyta X,Embryophyceae,Embryophyceae X,Embryophyceae XX,Grewia,Grewia occidentalis,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,Archaeplastida,Streptophyta,Streptophyta X,Embryophyceae,Embryophyceae X,Embryophyceae XX,Haloragis,Haloragis erecta,0,0,0,0.375234522,0,0,0,0,0
+Eukaryota,Archaeplastida,Streptophyta,Streptophyta X,Embryophyceae,Embryophyceae X,Embryophyceae XX,Hordeum,Hordeum vulgare,0,0,0,0,0,0.014078558,0,0,0
+Eukaryota,Archaeplastida,Streptophyta,Streptophyta X,Embryophyceae,Embryophyceae X,Embryophyceae XX,Iris,Iris rossii,0,0,0,0.187617261,0,0,0,0,0
+Eukaryota,Archaeplastida,Streptophyta,Streptophyta X,Embryophyceae,Embryophyceae X,Embryophyceae XX,Litchi,Litchi chinensis,0,0,0,0,0,0,0,0,0.049925112
+Eukaryota,Archaeplastida,Streptophyta,Streptophyta X,Embryophyceae,Embryophyceae X,Embryophyceae XX,Lithocarpus,Lithocarpus rufovillosus,0.142045455,0.113122172,0,0,0,0.014078558,0,0,0
+Eukaryota,Archaeplastida,Streptophyta,Streptophyta X,Embryophyceae,Embryophyceae X,Embryophyceae XX,Malus,Malus sp.,0,0.037707391,0,0,0,0,0,0,0.024962556
+Eukaryota,Archaeplastida,Streptophyta,Streptophyta X,Embryophyceae,Embryophyceae X,Embryophyceae XX,Mazus,Mazus pumilus,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,Archaeplastida,Streptophyta,Streptophyta X,Embryophyceae,Embryophyceae X,Embryophyceae XX,Musa,Musa acuminata,0.028409091,0,0,0,0,0,0,0,0
+Eukaryota,Archaeplastida,Streptophyta,Streptophyta X,Embryophyceae,Embryophyceae X,Embryophyceae XX,Nuphar,Nuphar shimadae,0,0.037707391,0,0,0,0,0,0,0
+Eukaryota,Archaeplastida,Streptophyta,Streptophyta X,Embryophyceae,Embryophyceae X,Embryophyceae XX,Panax,Panax ginseng,0,0,0,0,0,0,0,0,0.149775337
+Eukaryota,Archaeplastida,Streptophyta,Streptophyta X,Embryophyceae,Embryophyceae X,Embryophyceae XX,Perrottetia,Perrottetia longistylis,0,0,0,0,0,0,0,0,0.049925112
+Eukaryota,Archaeplastida,Streptophyta,Streptophyta X,Embryophyceae,Embryophyceae X,Embryophyceae XX,Plantago,Plantago lanceolata,0,0,0,0.187617261,0,0,0,0,0
+Eukaryota,Archaeplastida,Streptophyta,Streptophyta X,Embryophyceae,Embryophyceae X,Embryophyceae XX,Platanus,Platanus occidentalis,0,0,0,0.750469043,0,0,0.595238095,0,0
+Eukaryota,Archaeplastida,Streptophyta,Streptophyta X,Embryophyceae,Embryophyceae X,Embryophyceae XX,Populus,Populus trichocarpa,0,0,1.5625,0,0,0.056314233,13.69047619,0,0.024962556
+Eukaryota,Archaeplastida,Streptophyta,Streptophyta X,Embryophyceae,Embryophyceae X,Embryophyceae XX,Prunus,Prunus persica,0,0.037707391,0,0,0,0,0,0,0
+Eukaryota,Archaeplastida,Streptophyta,Streptophyta X,Embryophyceae,Embryophyceae X,Embryophyceae XX,Rheum,Rheum kialense,0,0,0,0,0,0,0,0,0.049925112
+Eukaryota,Archaeplastida,Streptophyta,Streptophyta X,Embryophyceae,Embryophyceae X,Embryophyceae XX,Rheum,Rheum palmatum,0,0,0,0,0,0,0,0,0.199700449
+Eukaryota,Archaeplastida,Streptophyta,Streptophyta X,Embryophyceae,Embryophyceae X,Embryophyceae XX,Salix,Salix reticulata,0,0,0,0,0,0,0.595238095,0,0
+Eukaryota,Archaeplastida,Streptophyta,Streptophyta X,Embryophyceae,Embryophyceae X,Embryophyceae XX,Schinus,Schinus molle,0,0.037707391,0,0,0,0,0,0,0
+Eukaryota,Archaeplastida,Streptophyta,Streptophyta X,Embryophyceae,Embryophyceae X,Embryophyceae XX,Suregada,Suregada aequorea,0,0.113122172,0,0,0,0,0,0,0
+Eukaryota,Archaeplastida,Streptophyta,Streptophyta X,Embryophyceae,Embryophyceae X,Embryophyceae XX,Triticum,Triticum aestivum,0.113636364,0,0,0,0,0,0,0,0
+Eukaryota,Archaeplastida,Streptophyta,Streptophyta X,Embryophyceae,Embryophyceae X,Embryophyceae XX,Vitis,Vitis labrusca,0,0,0,0,2.142857143,0,0,0,0
+Eukaryota,Archaeplastida,Streptophyta,Streptophyta X,Embryophyceae,Embryophyceae X,Embryophyceae XX,Xylosma,Xylosma congesta,0,0,0,0,0,0.042235675,0,0,0
+Eukaryota,Archaeplastida,Streptophyta,Streptophyta X,Embryophyceae,Embryophyceae X,Embryophyceae XX,Zannichellia,Zannichellia palustris,0,0,0,0,0,0,0,0,0.049925112
+Eukaryota,Cryptista,Cryptophyta,Cryptophyta X,Cryptophyceae,Cryptomonadales,Cryptomonadales X,Cryptomonadales XX,XX sp.,0.056818182,0,0,0,0,0,0,0,0.723914129
+Eukaryota,Cryptista,Cryptophyta,Cryptophyta X,Cryptophyceae,Cryptomonadales,Cryptomonadales X,Cryptomonas,Cryptomonas sp.,0.085227273,0.527903469,0,0.562851782,0,0.056314233,0,0,4.443334998
+Eukaryota,Cryptista,Cryptophyta,Cryptophyta X,Cryptophyceae,Cryptomonadales,Cryptomonadales X,Cryptomonas,Cryptomonas marssonii,0,0.075414781,0,0,0,0.08447135,0,0,0.049925112
+Eukaryota,Cryptista,Cryptophyta,Cryptophyta X,Cryptophyceae,Cryptomonadales,Cryptomonadales X,Cryptomonas,Cryptomonas curvata,0,0,0,0,0,0.028157117,0,0,0.024962556
+Eukaryota,Cryptista,Cryptophyta,Cryptophyta X,Cryptophyceae,Cryptomonadales,Cryptomonadales X,Cryptomonas,Cryptomonas obovata,0,0,0,0,0,0.014078558,0,0,0
+Eukaryota,Cryptista,Cryptophyta,Cryptophyta X,Cryptophyceae,Cryptomonadales,Cryptomonadales X,Cryptomonas,Cryptomonas pyrenoidifera,0,0,0,0,0,0,0,0,0.32451323
+Eukaryota,Cryptista,Cryptophyta,Cryptophyta X,Cryptophyceae,Cryptomonadales,Cryptomonadales X,Komma,Komma caudata,0,0,0,0,0,0,0,0,0.099850225
+Eukaryota,Cryptista,Cryptophyta,Cryptophyta X,Cryptophyceae,Cryptomonadales,Hemiselmidaceae,Chroomonas,Chroomonas collegionis,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,Cryptista,Cryptophyta,Cryptophyta X,Cryptophyceae,Cryptomonadales,Hemiselmidaceae,Chroomonas,Chroomonas placoidea,0,0,0,0,0,0,0,0,0.049925112
+Eukaryota,Cryptista,Cryptophyta,Cryptophyta X,Cryptophyceae,Cryptophyceae-Basal-1,Cryptophyceae-Basal-1 X,Cryptophyceae-Basal-1 XX,XX sp.,0.198863636,0,0,0.375234522,0,0,0,0.653594771,0
+Eukaryota,Cryptista,Cryptophyta,Cryptophyta X,Cryptophyceae,Cryptophyceae-Basal-2,Cryptophyceae-Basal-2 X,Cryptophyceae-Basal-2 XX,XX sp.,0,0,0,0,0,0,0,0,0.074887668
+Eukaryota,Cryptista,Cryptophyta,Cryptophyta X,Cryptophyceae,Goniomonadales,Goniomonadales X,Goniomonas,Goniomonas truncata,0,0.037707391,0,0,0,0,0,0,0.074887668
+Eukaryota,Cryptista,Kathablepharidacea,Kathablepharida,Kathablepharidea,Kathablepharidida,Kathablepharidida X,Kathablepharidida XX,XX sp.,2.698863636,0.037707391,0,0.187617261,0.714285714,0.014078558,0,0,0
+Eukaryota,Excavata,Discoba,Discoba X,Heterolobosea,Tetramitia III,Vahlkampfiidae III,Naegleria,Naegleria clarki,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,Excavata,Discoba,Discoba X,Heterolobosea,Tetramitia III,Vahlkampfiidae III,Naegleria,Naegleria jejuensis,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,Excavata,Discoba,Discoba X,Heterolobosea,Tetramitia III,Vahlkampfiidae III,Naegleria,Naegleria koreanum,0,0,0,0,0,0,0,0,0.074887668
+Eukaryota,Excavata,Discoba,Discoba X,Heterolobosea,Tetramitia III,Vahlkampfiidae III,Naegleria,Naegleria neojejuensis,0,0,0,0,0,0,0,0,0.149775337
+Eukaryota,Excavata,Discoba,Discoba X,Heterolobosea,Tetramitia III,Vahlkampfiidae III,Naegleria,Naegleria sp.,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,Excavata,Discoba,Euglenozoa,Euglenida,Petalomonadida,Eupetalomonads X,Eupetalomonads XX,XX sp.,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,Excavata,Discoba,Euglenozoa,Euglenophyceae,Euglenales,Euglenaceae,Colacium,Colacium sp.,0,0,0,0,0,0,0,0,0.249625562
+Eukaryota,Excavata,Discoba,Euglenozoa,Euglenophyceae,Euglenales,Euglenaceae,Colacium,Colacium vesiculosum,0,0,0,0,0,0,0,0,0.399400899
+Eukaryota,Excavata,Discoba,Euglenozoa,Euglenophyceae,Euglenales,Euglenaceae,Euglena,Euglena agilis,0,0,0,0,0,0,0,0,0.049925112
+Eukaryota,Excavata,Discoba,Euglenozoa,Euglenophyceae,Euglenales,Euglenaceae,Euglena,Euglena pseudostellata,0,0,0,0,0,0,0,0,0.049925112
+Eukaryota,Excavata,Discoba,Euglenozoa,Euglenophyceae,Euglenales,Euglenaceae,Euglena,Euglena tristella,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,Excavata,Discoba,Euglenozoa,Euglenophyceae,Euglenales,Euglenaceae,Monomorphina,Monomorphina piriformis,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,Excavata,Discoba,Euglenozoa,Euglenophyceae,Euglenales,Euglenaceae,Trachelomonas,Trachelomonas sp.,0,0,0,0,0,0,0,0,0.049925112
+Eukaryota,Excavata,Discoba,Euglenozoa,Euglenophyceae,Euglenales,Phacaceae,Phacus,Phacus horeiformis,0,0,0,0,0,0,0,0,0.049925112
+Eukaryota,Excavata,Discoba,Euglenozoa,Euglenophyceae,Euglenales,Phacaceae,Phacus,Phacus skujae,0,0,0,0,0,0,0,0,0.074887668
+Eukaryota,Excavata,Discoba,Euglenozoa,Euglenophyceae,Euglenales,Phacaceae,Phacus,Phacus sp.,0,0,0,0,0,0,0,0,0.049925112
+Eukaryota,Excavata,Discoba,Euglenozoa,Kinetoplastea,Eubodonida,Bodonidae,Bodo,Bodo edax,0,0,0,0,0,0,0,0,0.049925112
+Eukaryota,Excavata,Discoba,Euglenozoa,Kinetoplastea,Eubodonida,Bodonidae,Bodo,Bodo sp.,0,0,0,0,0,0,0,0,0.149775337
+Eukaryota,Excavata,Discoba,Euglenozoa,Kinetoplastea,Kinetoplastea X,Kinetoplastea XX,Kinetoplastea XX MET3,MET3 sp.,0,0,0,0,0,0,0,0,0.049925112
+Eukaryota,Excavata,Discoba,Euglenozoa,Kinetoplastea,Kinetoplastea X,Kinetoplastea XX,Kinetoplastea XX MET6,MET6 sp.,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,Excavata,Discoba,Euglenozoa,Kinetoplastea,Kinetoplastea X,Kinetoplastea XX,Kinetoplastea XX MET8,MET8 sp.,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,Excavata,Discoba,Euglenozoa,Kinetoplastea,Kinetoplastea X,Kinetoplastea XX,Kinetoplastea XXX,XXX sp.,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,Excavata,Discoba,Euglenozoa,Kinetoplastea,Kinetoplastea X,Kinetoplastea XX,Rhynchobodo,Rhynchobodo sp.,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,Excavata,Discoba,Euglenozoa,Kinetoplastea,Neobodonida,Neobodonidae,Neobodo,Neobodo sp.,0,0,0,0,0,0,0,0,0.524213679
+Eukaryota,Excavata,Discoba,Euglenozoa,Kinetoplastea,Neobodonida,Rhynchomonadidae,Rhynchomonas,Rhynchomonas sp.,0,0,0,0,0,0,0,0,0.299550674
+Eukaryota,Excavata,Discoba,Euglenozoa,Kinetoplastea,Parabodonida,Parabodonidae,Procryptobia,Procryptobia sorokini,0,0,0,0,0,0,0,0,0.049925112
+Eukaryota,Excavata,Discoba,Euglenozoa,Kinetoplastea,Trypanosomatida,Trypanosomatidae,Herpetomonas,Herpetomonas isaaci,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,Excavata,Discoba,Euglenozoa,Kinetoplastea,Trypanosomatida,Trypanosomatidae,Herpetomonas,Herpetomonas sp.,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,Excavata,Discoba,Euglenozoa,Kinetoplastea,Trypanosomatida,Trypanosomatidae,Phytomonas,Phytomonas serpens,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,Excavata,Discoba,Euglenozoa,Kinetoplastea,Trypanosomatida,Trypanosomatidae,Zelonia,Zelonia costaricensis,0,0,0,0,0,0,0,0,0.074887668
+Eukaryota,Haptista,Haptophyta,Haptophyta X,Haptophyta Clade HAP1,Haptophyta Clade HAP1 X,Haptophyta Clade HAP1 XX,Haptophyta Clade HAP1 XXX,XXX sp.,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,Obazoa,Opisthokonta,Choanoflagellata,Choanoflagellatea,Choanoflagellatea X,Choanoflagellatea XX,Salpingoeca,Salpingoeca punica,0,0,0,0,0,0,0.595238095,0,0
+Eukaryota,Obazoa,Opisthokonta,Choanoflagellata,Choanoflagellatea,Choanoflagellatea X,Choanoflagellatea XX Group L,Choanoflagellatea XXX Group L X,X sp.,0.113636364,0,0,0,0,0,0,0.326797386,0
+Eukaryota,Obazoa,Opisthokonta,Choanoflagellata,Choanoflagellatea,Craspedida,Monosigidae Group O,Monosigidae Group O X,X sp.,0,0,0,0,0,0,0,0,0.049925112
+Eukaryota,Obazoa,Opisthokonta,Choanoflagellata,Choanoflagellatea,Craspedida,Salpingoecidae Group C1,Salpingoecidae Group C1 X,X sp.,0,0,0,0,0,0,0,0,0.049925112
+Eukaryota,Obazoa,Opisthokonta,Choanoflagellata,Choanoflagellatea,Craspedida,Salpingoecidae Group C2,Salpingoecidae Group C2 X,X sp.,0,0,0,0,0,0,0.595238095,0,0.024962556
+Eukaryota,Obazoa,Opisthokonta,Fungi,Aphelidiomycota,Aphelidiales,Aphelidiaceae,Aphelidium,Aphelidium sp.,0,0,0,0,0,0.014078558,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Fungi,Ascomycota,Ascomycota X,Ascomycota XX,Ascomycota XXX,XXX sp.,0.085227273,0.075414781,0,0,0,0,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Fungi,Ascomycota,Pezizomycotina,Dothideomycetes,Clavariopsis,Clavariopsis aquatica,0,0,0,0,0,0,0,0,0.074887668
+Eukaryota,Obazoa,Opisthokonta,Fungi,Ascomycota,Pezizomycotina,Dothideomycetes,Coniothyrium,Coniothyrium fuckelii,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,Obazoa,Opisthokonta,Fungi,Ascomycota,Pezizomycotina,Dothideomycetes,Cryomyces,Cryomyces antarcticus,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,Obazoa,Opisthokonta,Fungi,Ascomycota,Pezizomycotina,Dothideomycetes,Dothideomycetes X,X sp.,0,0,0,0,0,0,0,0,0.099850225
+Eukaryota,Obazoa,Opisthokonta,Fungi,Ascomycota,Pezizomycotina,Dothideomycetes,Leptosphaeria,Leptosphaeria maculans,0,0,0,0,0,0,0,0,0.049925112
+Eukaryota,Obazoa,Opisthokonta,Fungi,Ascomycota,Pezizomycotina,Dothideomycetes,Mycosphaerella,Mycosphaerella sp.,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,Obazoa,Opisthokonta,Fungi,Ascomycota,Pezizomycotina,Dothideomycetes,Paraconiothyrium,Paraconiothyrium sp.,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,Obazoa,Opisthokonta,Fungi,Ascomycota,Pezizomycotina,Dothideomycetes,Phaeosphaeriopsis,Phaeosphaeriopsis glaucopunctata,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,Obazoa,Opisthokonta,Fungi,Ascomycota,Pezizomycotina,Eurotiomycetes,Eurotiomycetes X,X sp.,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,Obazoa,Opisthokonta,Fungi,Ascomycota,Pezizomycotina,Eurotiomycetes,Phaeoannellomyces,Phaeoannellomyces elegans,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,Obazoa,Opisthokonta,Fungi,Ascomycota,Pezizomycotina,Eurotiomycetes,Phialophora,Phialophora sp.,0,0,0,0,0,0,0,0,0.049925112
+Eukaryota,Obazoa,Opisthokonta,Fungi,Ascomycota,Pezizomycotina,Leotiomycetes,Neocudoniella,Neocudoniella radicella,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,Obazoa,Opisthokonta,Fungi,Ascomycota,Pezizomycotina,New-Pezizomycotina-family,New-Pezizomycotina-family X,X sp.,0.738636364,0,0,0,0,0,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Fungi,Ascomycota,Pezizomycotina,Sordariomycetes,Acremonium,Acremonium sclerotigenum,0,0,0,0,0,0.014078558,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Fungi,Ascomycota,Pezizomycotina,Sordariomycetes,Calcarisporium,Calcarisporium arbuscula,0,0.037707391,0,0,0,0,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Fungi,Ascomycota,Pezizomycotina,Sordariomycetes,Diaporthe,Diaporthe amygdali,0,0.037707391,0,0,0,0,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Fungi,Ascomycota,Pezizomycotina,Sordariomycetes,Pyricularia,Pyricularia oryzae,0,0.037707391,0,0,0,0,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Fungi,Ascomycota,Pezizomycotina,Sordariomycetes,Trichocladium,Trichocladium asperum,0.028409091,0,0,0,0,0,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Fungi,Ascomycota,Saccharomycotina,Saccharomycetales,Geotrichum,Geotrichum candidum,0.028409091,0,0,0,0,0,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Fungi,Ascomycota,Saccharomycotina,Saccharomycetales,Saccharomycetales X,X sp.,0,0.037707391,0,0,0,0,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Fungi,Ascomycota,Saccharomycotina,Saccharomycetales,Yarrowia,Yarrowia lipolytica,0,0.037707391,0,0,0,0,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Fungi,Ascomycota,Taphrinomycotina,Archaeorhizomycetales,Archaeorhizomyces,Archaeorhizomyces sp.,0.823863636,0,0,0,0,0,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Fungi,Ascomycota,Taphrinomycotina,Taphrinomycetes,Taphrina,Taphrina deformans,0.113636364,0.301659125,0,0,0,0,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Fungi,Ascomycota,Taphrinomycotina,Taphrinomycetes,Taphrina,Taphrina sp.,0,0,0,0,0,0,0,0,0.049925112
+Eukaryota,Obazoa,Opisthokonta,Fungi,Basidiomycota,Agaricomycotina,Agaricomycetes,Agaricomycetes X,X sp.,0,0.301659125,0.78125,0,0,0.028157117,0,0,0.024962556
+Eukaryota,Obazoa,Opisthokonta,Fungi,Basidiomycota,Agaricomycotina,Agaricomycetes,Albatrellus,Albatrellus sp.,0,0.075414781,0,0,0,0,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Fungi,Basidiomycota,Agaricomycotina,Agaricomycetes,Cylindrobasidium,Cylindrobasidium laeve,0,0.037707391,0,0,0,0,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Fungi,Basidiomycota,Agaricomycotina,Agaricomycetes,Cystofilobasidium,Cystofilobasidium infirmominiatum,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,Obazoa,Opisthokonta,Fungi,Basidiomycota,Agaricomycotina,Agaricomycetes,Ganoderma,Ganoderma australe,0.113636364,0,0,0,0,0,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Fungi,Basidiomycota,Agaricomycotina,Agaricomycetes,Grifola,Grifola frondosa,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,Obazoa,Opisthokonta,Fungi,Basidiomycota,Agaricomycotina,Agaricomycetes,Hexagonia,Hexagonia hirta,0,0.037707391,0,0,0,0,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Fungi,Basidiomycota,Agaricomycotina,Agaricomycetes,Lentinus,Lentinus sp.,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,Obazoa,Opisthokonta,Fungi,Basidiomycota,Agaricomycotina,Agaricomycetes,Lignosus,Lignosus rhinocerotis,0,0,0,0,0,0,0,0,0.049925112
+Eukaryota,Obazoa,Opisthokonta,Fungi,Basidiomycota,Agaricomycotina,Agaricomycetes,Microporus,Microporus xanthopus,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,Obazoa,Opisthokonta,Fungi,Basidiomycota,Agaricomycotina,Agaricomycetes,Termitomyces,Termitomyces sp.,0.028409091,0.188536953,0,0,0,0,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Fungi,Basidiomycota,Agaricomycotina,Agaricomycetes,Trametes,Trametes versicolor,0.028409091,0,0,0,0,0,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Fungi,Basidiomycota,Agaricomycotina,Agaricomycetes,Trametes,Trametes suaveolens,0,0,0,0,0,0,0,0,0.049925112
+Eukaryota,Obazoa,Opisthokonta,Fungi,Basidiomycota,Agaricomycotina,Agaricomycetes,Tricholoma,Tricholoma bakamatsutake,0,0.037707391,0,0,0,0,0,0,0.024962556
+Eukaryota,Obazoa,Opisthokonta,Fungi,Basidiomycota,Agaricomycotina,Agaricomycetes,Vuilleminia,Vuilleminia comedens,0.028409091,0,0,0,0,0,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Fungi,Basidiomycota,Agaricomycotina,Tremellomycetes,Cryptococcus,Cryptococcus carnescens,0,0,0,0,0,0,0,0,0.049925112
+Eukaryota,Obazoa,Opisthokonta,Fungi,Basidiomycota,Agaricomycotina,Tremellomycetes,Cryptococcus,Cryptococcus dimennae,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,Obazoa,Opisthokonta,Fungi,Basidiomycota,Agaricomycotina,Tremellomycetes,Filobasidium,Filobasidium oeirense,0,0.037707391,0,0,0,0,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Fungi,Basidiomycota,Agaricomycotina,Tremellomycetes,Tremellomycetes X,X sp.,0,0.037707391,0,0,0,0.014078558,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Fungi,Basidiomycota,Pucciniomycotina,Agaricostilbomycetes,Bensingtonia,Bensingtonia changbaiensis,0,0,0,0,0,0,0,0,0.049925112
+Eukaryota,Obazoa,Opisthokonta,Fungi,Basidiomycota,Pucciniomycotina,Agaricostilbomycetes,Bensingtonia,Bensingtonia yuccicola,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,Obazoa,Opisthokonta,Fungi,Basidiomycota,Pucciniomycotina,Cystobasidiomycetes,Rhodotorula,Rhodotorula bacarum,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,Obazoa,Opisthokonta,Fungi,Basidiomycota,Pucciniomycotina,Pucciniomycetes,Melampsora,Melampsora medusae,0,0,0,0,0,0,1.19047619,0,0
+Eukaryota,Obazoa,Opisthokonta,Fungi,Basidiomycota,Pucciniomycotina,Pucciniomycetes,Melampsora,Melampsora larici-populina,0,0,0,0,0,0,0,0,0.074887668
+Eukaryota,Obazoa,Opisthokonta,Fungi,Basidiomycota,Ustilaginomycotina,Exobasidiomycetes,Exobasidiomycetes X,X sp.,0.056818182,0.037707391,0,0,0,0,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Fungi,Basidiomycota,Ustilaginomycotina,Exobasidiomycetes,Malassezia,Malassezia restricta,0.028409091,0,0,0,0,0,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Fungi,Basidiomycota,Ustilaginomycotina,Ustilaginomycetes,Ustilaginomycetes X,X sp.,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,Obazoa,Opisthokonta,Fungi,Blastocladiomycota,Blastocladiomycotina,Blastocladiomycetes,Blastocladiomycota XX,X sp.,0,0,0,0,0,0,0,0,0.099850225
+Eukaryota,Obazoa,Opisthokonta,Fungi,Blastocladiomycota,Blastocladiomycotina,Blastocladiomycetes,Catenaria,Catenaria anguillulae,0,0,0,0,0,0,0,0,0.049925112
+Eukaryota,Obazoa,Opisthokonta,Fungi,Blastocladiomycota,Blastocladiomycotina,Blastocladiomycetes,Catenophlyctis,Catenophlyctis variabilis,0,0,0,0,0,0,0,0,0.074887668
+Eukaryota,Obazoa,Opisthokonta,Fungi,Chytridiomycota,Chytridiales,Chytridiaceae,Chytriomyces,Chytriomyces sp.,0,0.037707391,0,0,0,0,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Fungi,Chytridiomycota,Chytridiales,Chytridiales X,Chytridiales XX,XX sp.,0.113636364,0.226244344,0,0.187617261,1.428571429,0.042235675,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Fungi,Chytridiomycota,Chytridiales,Chytridiomycetaceae,Avachytrium,Avachytrium platense,0.028409091,0,0,0,0,0,0,0,0.024962556
+Eukaryota,Obazoa,Opisthokonta,Fungi,Chytridiomycota,Chytridiales,Chytridiomycetaceae,Rhizidium,Rhizidium endosporangiatum,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,Obazoa,Opisthokonta,Fungi,Chytridiomycota,Chytridiales,Chytridiomycetaceae,Rhizoclosmatium,Rhizoclosmatium globosum,0,0.037707391,0,0,0,0,0,0,0.299550674
+Eukaryota,Obazoa,Opisthokonta,Fungi,Chytridiomycota,Chytridiales,Chytridiomycetaceae,Rhizoclosmatium,Rhizoclosmatium sp.,0,0,0,0,0,0,0,0,0.524213679
+Eukaryota,Obazoa,Opisthokonta,Fungi,Chytridiomycota,Chytridiomycota X,Chytridiomycota XX,Chytridiomycota XXX,XXX sp.,1.505681818,0.075414781,0,0,0,3.998310573,0,0,0.199700449
+Eukaryota,Obazoa,Opisthokonta,Fungi,Chytridiomycota,Chytridiomycota X,Chytridiomycota XX,Dangeardia,Dangeardia mamillata,0,0.377073906,0,0,0,0,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Fungi,Chytridiomycota,Cladochytriales,Cladochytriaceae,Catenochytridium,Catenochytridium sp.,0,0,0,0.187617261,0,0,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Fungi,Chytridiomycota,Gromochytriales,Gromochytriaceae,Gromochytrium,Gromochytrium mamkaevae,0,0.075414781,0,0,0,0,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Fungi,Chytridiomycota,Monoblepharidales,Monoblepharidaceae,Monoblepharella,Monoblepharella sp.,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,Obazoa,Opisthokonta,Fungi,Chytridiomycota,Rhizophydiales,Rhizophydiaceae,Rhizophydium,Rhizophydium sp.,0.056818182,0,0,0,0,0.014078558,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Fungi,Chytridiomycota,Rhizophydiales,Rhizophydiaceae,Rhizophydium,Rhizophydium patellarium,0,0,0,0,0,0,1.19047619,0,0
+Eukaryota,Obazoa,Opisthokonta,Fungi,Chytridiomycota,Rhizophydiales,Rhizophydiales X,Rhizophydiales XX,XX sp.,0.170454545,2.149321267,0,0,0,0.056314233,0,0,2.596105841
+Eukaryota,Obazoa,Opisthokonta,Fungi,Chytridiomycota,Spizellomycetales,Spizellomycetales X,Spizellomycetales XX,XX sp.,0.056818182,0.075414781,0,0,0,0,0,0,0.049925112
+Eukaryota,Obazoa,Opisthokonta,Fungi,Chytridiomycota,Zygophlyctidales,Zygophlyctidaceae,Zygophlyctis,Zygophlyctis planktonica,0,0,0,0,0,0.014078558,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Fungi,Fungi X,Fungi XX,Fungi XXX,Fungi XXXX,XXXX sp.,0.568181818,0.113122172,0,0,0,0.140785584,0,21.24183007,0
+Eukaryota,Obazoa,Opisthokonta,Fungi,Monoblepharidomycetes,Monoblepharidomycetes X,Monoblepharidomycetes XX,Monoblepharidales XXX,XXX sp.,0,0.188536953,0.78125,0,0,0,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Fungi,Rozellomycota,Rozellomycota X,Rozellomycota XX,Rozella,Rozella multimorpha,0,0,0,0,0,0.014078558,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Fungi,Rozellomycota,Rozellomycota X,Rozellomycota XX,Rozellomycota XXX,XXX sp.,0.227272727,0,0,0.187617261,0.714285714,0,0.595238095,0.653594771,0.099850225
+Eukaryota,Obazoa,Opisthokonta,Fungi,Zoopagomycota,Entomophthoromycotina,Entomophthorales,Entomophthora,Entomophthora culicis,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,Obazoa,Opisthokonta,Fungi,Zoopagomycota,Entomophthoromycotina,Entomophthoromycotina X,Basidiobolus,Basidiobolus sp.,0.142045455,0,0,0,0,0,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Fungi,Zoopagomycota,Entomophthoromycotina,Entomophthoromycotina X,Furia,Furia neopyralidarum,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,Obazoa,Opisthokonta,Fungi,Zoopagomycota,Entomophthoromycotina,Entomophthoromycotina X,Furia,Furia pieris,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,Obazoa,Opisthokonta,Fungi,Zoopagomycota,Entomophthoromycotina,Entomophthoromycotina X,Pandora,Pandora blunckii,0,0,0,0,0,0,0,0,0.174737893
+Eukaryota,Obazoa,Opisthokonta,Fungi,Zoopagomycota,Entomophthoromycotina,Entomophthoromycotina X,Pandora,Pandora dipterigena,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,Obazoa,Opisthokonta,Fungi,Zoopagomycota,Entomophthoromycotina,Entomophthoromycotina X,Pandora,Pandora neoaphidis,0,0,0,0,0,0,0,0,0.32451323
+Eukaryota,Obazoa,Opisthokonta,Fungi,Zoopagomycota,Entomophthoromycotina,Entomophthoromycotina X,Zoophthora,Zoophthora radicans,0,0,0,0,0,0,0,0,0.64902646
+Eukaryota,Obazoa,Opisthokonta,Fungi,Zoopagomycota,Kickxellomycotina,Kickxellomycotina X,Asellaria,Asellaria ligiae,0,0.037707391,0,0,0,0,0,0,2.371442836
+Eukaryota,Obazoa,Opisthokonta,Ichthyosporea,Ichthyophonida,Pseudoperkinsidae,Pseudoperkinsidae X,Anurofeca,Anurofeca sp.,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,Obazoa,Opisthokonta,Ichthyosporea,Ichthyophonida,Psorospermidae,Psorospermidae X,Psorospermium,Psorospermium haeckeli,0.028409091,0,0,0,0,0,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Annelida,Annelida X,Annelida XX,Annelida XXX,XXX sp.,0,0.037707391,0,0,0,0,0,0,0.074887668
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Annelida,Annelida X,Annelida XX,Stylaria,Stylaria sp.,0,0,0,0,0,0,0,0,0.074887668
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Arthropoda,Crustacea,Branchiopoda,Acroperus,Acroperus harpae,0.028409091,0,0,0,0,0,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Arthropoda,Crustacea,Branchiopoda,Chydorus,Chydorus sphaericus,0.340909091,0,0,0,0,0,0,0,1.997004493
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Arthropoda,Crustacea,Branchiopoda,Daphnia,Daphnia pulex,1.306818182,1.131221719,0,0,0,8.334506547,0,0,0.549176236
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Arthropoda,Crustacea,Branchiopoda,Daphnia,Daphnia magna,0,0,0,0,0,0,0,0,0.074887668
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Arthropoda,Crustacea,Branchiopoda,Pleuroxus,Pleuroxus aduncus,0.113636364,0,0,0,0,0,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Arthropoda,Crustacea,Branchiopoda,Scapholeberis,Scapholeberis mucronata,0.284090909,0,0,0,0,0,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Arthropoda,Crustacea,Branchiopoda,Simocephalus,Simocephalus serrulatus,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Arthropoda,Crustacea,Malacostraca,Asellus,Asellus aquaticus,0,0,0,0,4.285714286,0,0,0,0.024962556
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Arthropoda,Crustacea,Maxillopoda,Acanthocyclops,Acanthocyclops viridis,4.0625,0,0,0,0,2.041390962,0,0,0.249625562
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Arthropoda,Crustacea,Maxillopoda,Acanthodiaptomus,Acanthodiaptomus pacificus,0.028409091,0.037707391,0,0,0,0.070392792,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Arthropoda,Crustacea,Maxillopoda,Aglaodiaptomus,Aglaodiaptomus clavipoides,0.056818182,0,0,0,0,0.239335492,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Arthropoda,Crustacea,Maxillopoda,Aglaodiaptomus,Aglaodiaptomus leptopus,0.056818182,0.037707391,0,0,0,0.140785584,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Arthropoda,Crustacea,Maxillopoda,Aglaodiaptomus,Aglaodiaptomus spatulocrenatus,0.113636364,0.150829563,0,0,0,0.718006476,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Arthropoda,Crustacea,Maxillopoda,Arctodiaptomus,Arctodiaptomus dorsalis,0.028409091,0,0,0,0,0,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Arthropoda,Crustacea,Maxillopoda,Copidodiaptomus,Copidodiaptomus numidicus,0.198863636,0.150829563,0,0,0,0.661692243,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Arthropoda,Crustacea,Maxillopoda,Cyclopidae,Cyclopidae sp.,4.0625,2.752639517,0,0,0,17.7812192,0,0,0.124812781
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Arthropoda,Crustacea,Maxillopoda,Cyclops,Cyclops insignis,0,0.037707391,0,0,0,0.028157117,0,0.326797386,0
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Arthropoda,Crustacea,Maxillopoda,Cyclops,Cyclops sp.,0,0.829562594,0,0,0,1.098127552,0,0,0.024962556
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Arthropoda,Crustacea,Maxillopoda,Cyclops,Cyclops kolensis,0,0,0,0,0,0,0,0,0.274588118
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Arthropoda,Crustacea,Maxillopoda,Diaptomus,Diaptomus cyaneus,0.028409091,0.037707391,0,0,0,0.028157117,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Arthropoda,Crustacea,Maxillopoda,Eucyclops,Eucyclops macruroides,0.085227273,0,0,0,0,0,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Arthropoda,Crustacea,Maxillopoda,Eucyclops,Eucyclops serrulatus,3.977272727,0,0,0,0,0.028157117,0,0,2.546180729
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Arthropoda,Crustacea,Maxillopoda,Eucyclops,Eucyclops speratus,0,0,0,0,2.857142857,0,0,0,16.67498752
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Arthropoda,Crustacea,Maxillopoda,Eudiaptomus,Eudiaptomus gracilis,0.028409091,0.037707391,0,0,0,0.08447135,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Arthropoda,Crustacea,Maxillopoda,Eudiaptomus,Eudiaptomus sp.,0.454545455,0.263951735,0,0,0,2.745318879,0,0.980392157,0
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Arthropoda,Crustacea,Maxillopoda,Eudiaptomus,Eudiaptomus vulgaris,23.49431818,15.61085973,0,0,0,25.83415458,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Arthropoda,Crustacea,Maxillopoda,Gigantodiaptomus,Hemidiaptomus hungaricus,0,0,0,0,0,0.014078558,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Arthropoda,Crustacea,Maxillopoda,Heliodiaptomus,Heliodiaptomus kikuchii,0.028409091,0.037707391,0,0,0,0.070392792,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Arthropoda,Crustacea,Maxillopoda,Hesperodiaptomus,Hesperodiaptomus shoshone,0.028409091,0,0,0,0,0,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Arthropoda,Crustacea,Maxillopoda,Leptodiaptomus,Leptodiaptomus minutus,0.028409091,0.075414781,0,0,0,0.028157117,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Arthropoda,Crustacea,Maxillopoda,Macrocyclops,Macrocyclops albidus,1.079545455,0,0,0,0,0,0,0,0.499251123
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Arthropoda,Crustacea,Maxillopoda,Maxillopoda X,X sp.,1.164772727,0.904977376,0,0,0.714285714,4.11093904,0,0,1.298052921
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Arthropoda,Crustacea,Maxillopoda,Mesocyclops,Mesocyclops pehpeiensis,0.795454545,4.374057315,0,0,0,0.070392792,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Arthropoda,Crustacea,Maxillopoda,Mesocyclops,Mesocyclops sp.,0,0,0,0,0,0,0,0,0.374438342
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Arthropoda,Crustacea,Maxillopoda,Nitokra,Nitokra hibernica,0,0,0,0,0,0,15.47619048,0,0
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Arthropoda,Crustacea,Maxillopoda,Occidodiaptomus,Hemidiaptomus ingens,0.085227273,0,0,0,0,0.281571167,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Arthropoda,Crustacea,Maxillopoda,Paracyclops,Paracyclops chiltoni,0.056818182,0,0,0,0,0,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Arthropoda,Crustacea,Maxillopoda,Sinodiaptomus,Sinodiaptomus sarsi,0.056818182,0,0,0,0,0.014078558,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Arthropoda,Crustacea,Maxillopoda,Skistodiaptomus,Skistodiaptomus mississippiensis,0,0,0,0,0,0.014078558,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Arthropoda,Crustacea,Maxillopoda,Thermocyclops,Thermocyclops sp.,0,0.075414781,0,0,0,0,0,0,0.049925112
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Arthropoda,Crustacea,Maxillopoda,Tropocyclops,Tropocyclops ishidai,0.028409091,0,0,0,0,0,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Arthropoda,Hexapoda,Insecta,Acricotopus,Acricotopus lucens,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Arthropoda,Hexapoda,Insecta,Chironomus,Chironomus tepperi,0,0,0,0,0,0,0,0,0.374438342
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Arthropoda,Hexapoda,Insecta,Dixella,Dixella cornuta,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Arthropoda,Hexapoda,Insecta,Nephrotoma,Nephrotoma altissima,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Arthropoda,Hexapoda,Insecta,Toxoptera,Toxoptera citricida,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Bryozoa,Bryozoa X,Bryozoa XX,Asajirella,Asajirella gelatinosa,0,0,0,0,0,0,0,0,0.124812781
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Bryozoa,Bryozoa X,Bryozoa XX,Fredericella,Fredericella sultana,0.028409091,0,0,0,0,0,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Bryozoa,Bryozoa X,Bryozoa XX,Hyalinella,Hyalinella punctata,1.022727273,0,0,0,0,0,0,0,0.074887668
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Bryozoa,Bryozoa X,Bryozoa XX,Plumatella,Plumatella sp.,0.028409091,0,0,0,0,0,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Bryozoa,Bryozoa X,Bryozoa XX,Plumatella,Plumatella geimermassardi,0,0,0,0,0,0,0,0,0.499251123
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Cnidaria,Cnidaria X,Hydrozoa,Hydra,Hydra circumcincta,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Craniata,Craniata X,Craniata XX,Bos,Bos taurus,0,0.075414781,0,0,0,0,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Craniata,Craniata X,Craniata XX,Budorcas,Budorcas taxicolor,0.028409091,0,0,0,0,0,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Craniata,Craniata X,Craniata XX,Canis,Canis lupus,0.056818182,0.037707391,0,0,0,0,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Craniata,Craniata X,Craniata XX,Capra,Capra hircus,0.028409091,0.075414781,0,0,0,0,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Craniata,Craniata X,Craniata XX,Cavia,Cavia porcellus,0,0.037707391,0,0,0,0,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Craniata,Craniata X,Craniata XX,Craniata XXX,XXX sp.,0.113636364,0.377073906,0,0,0.714285714,0,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Craniata,Craniata X,Craniata XX,Delphinapterus,Delphinapterus leucas,0.113636364,0.113122172,0,0,0,0,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Craniata,Craniata X,Craniata XX,Gorilla,Gorilla gorilla,0.056818182,0.037707391,0,0,0,0,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Craniata,Craniata X,Craniata XX,Myotis,Myotis lucifugus,0.028409091,0.037707391,0,0,0,0,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Craniata,Craniata X,Craniata XX,Pan,Pan troglodytes,0.056818182,0,0,0,0,0,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Craniata,Craniata X,Craniata XX,Procavia,Procavia capensis,0,0.037707391,0,0,0,0,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Craniata,Craniata X,Craniata XX,Tarsius,Tarsius syrichta,0,0.037707391,0,0,0,0,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Craniata,Craniata X,Craniata XX,Vicugna,Vicugna pacos,0,0.113122172,0.78125,0,0,0,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Craniata,Craniata X,Mammalia,Callithrix,Callithrix jacchus,0,0.075414781,0,0,0,0,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Craniata,Craniata X,Mammalia,Cervus,nippon hortulorum,0.028409091,0,0,0,0,0,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Craniata,Craniata X,Mammalia,Dipodomys,Dipodomys ordii,0.056818182,0.075414781,0,0,0,0,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Craniata,Craniata X,Mammalia,Equus,Equus caballus,0.113636364,1.131221719,0,0,0,0,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Craniata,Craniata X,Mammalia,Erinaceus,Erinaceus europaeus,0.142045455,0.414781297,0,0,0,0,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Craniata,Craniata X,Mammalia,Homo,Homo sapiens,5.625,9.502262443,0,0.187617261,9.285714286,0,0.595238095,0,0
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Craniata,Craniata X,Mammalia,Ictidomys,Ictidomys tridecemlineatus,0.085227273,0.037707391,0,0,0,0,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Craniata,Craniata X,Mammalia,Macaca,Macaca fascicularis,0.056818182,0,0,0,0,0,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Craniata,Craniata X,Mammalia,Mammalia X,X sp.,0.113636364,0.188536953,0,0,0,0,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Craniata,Craniata X,Mammalia,Mus,Mus musculus,0,0,0,0,1.428571429,0,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Craniata,Craniata X,Mammalia,Ochotona,Ochotona princeps,0.426136364,1.131221719,0,0,1.428571429,0,0.595238095,0,0
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Craniata,Craniata X,Mammalia,Odocoileus,Odocoileus sp.,0,0.037707391,0,0,0,0,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Craniata,Craniata X,Mammalia,Oryctolagus,Oryctolagus cuniculus,0,0.113122172,0,0,0,0,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Craniata,Craniata X,Mammalia,Sorex,Sorex araneus,0.085227273,0.263951735,0,0,0,0,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Craniata,Craniata X,Mammalia,Tupaia,Tupaia belangeri,0.369318182,1.055806938,0,0,0.714285714,0,0.595238095,0,0
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Craniata,Craniata X,Mammalia,Tursiops,Tursiops truncatus,0.539772727,1.093514329,0,0,1.428571429,0,0,0,0.024962556
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Craniata,Craniata X,Teleostei,Salmo,Salmo salar,0,0.037707391,0,0,0,0,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Craniata,Craniata X,Teleostei,Siniperca,Siniperca chuatsi,0,0.037707391,0,0,0,0,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Craniata,Craniata X,Teleostei,Teleostei X,X sp.,0,0,0,0,0.714285714,0,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Gastrotricha,Gastrotricha X,Gastrotricha XX,Chaetonotus,Chaetonotus aemilianus,0.028409091,0,0,0,0,0,0,0,0.024962556
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Gastrotricha,Gastrotricha X,Gastrotricha XX,Chaetonotus,Chaetonotus gelidus,0,0.037707391,0,0,0,0,0,0,0.049925112
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Gastrotricha,Gastrotricha X,Gastrotricha XX,Chaetonotus,Chaetonotus jaceki,0,0,0,0,0,0,0,0,0.174737893
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Gastrotricha,Gastrotricha X,Gastrotricha XX,Gastrotricha XXX,XXX sp.,0,0,0.78125,0,2.857142857,0,16.07142857,0,0.174737893
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Mollusca,Bivalvia,Heteroconchia,Sphaerium,Sphaerium corneum,0.056818182,0,0,0,0,0,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Mollusca,Gastropoda,Caenogastropoda,Nassarius,Nassarius festivus,0,0,0,0,0,0,0,0,0.074887668
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Mollusca,Gastropoda,Heterobranchia,Radix,Radix auricularia,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Nematoda,Chromadorea,Chromadorea X,Chromadorea XX,XX sp.,0.085227273,0.037707391,0,0,0,0.014078558,8.928571429,0,0.024962556
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Nematoda,Chromadorea,Chromadorea X,Curviditis,Curviditis sp.,0.142045455,0,0,0,0,0,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Nematoda,Chromadorea,Chromadorea X,Eumonhystera,Eumonhystera filiformis,0.028409091,0,0,0,0,0,0,0,0.024962556
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Nematoda,Chromadorea,Chromadorea X,Eumonhystera,Eumonhystera sp.,0.056818182,0,0,0,0,0.014078558,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Nematoda,Chromadorea,Chromadorea X,Tridentulus,Tridentulus sp.,0,0,0,0,0,0,0,0,0.199700449
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Nematoda,Chromadorea,Chromadorea X,Wilsonema,Wilsonema schuurmansstekhoveni,0,0,0,0,0,0,0,0,0.049925112
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Nematoda,Enoplea,Enoplea X,Tobrilus,Tobrilus gracilis,0,0,0,0,0,0,0,0,0.049925112
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Platyhelminthes,Turbellaria,Catenulida,Catenula,Catenula lemnae,0,0,0,0,0,0,1.19047619,0,0
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Platyhelminthes,Turbellaria,Macrostomorpha,Microstomum,Microstomum lineare,0,0.226244344,0,0,0,0,0,0,0.049925112
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Platyhelminthes,Turbellaria,Rhabdocoela,Krumbachia,Krumbachia sp.,0.056818182,0,0,0,0,0,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Porifera,Porifera X,Demospongiae,Baikalospongia,Baikalospongia bacillifera,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Porifera,Porifera X,Demospongiae,Ephydatia,Ephydatia fluviatilis,0.028409091,0.226244344,0,0,0,0,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Porifera,Porifera X,Demospongiae,Ephydatia,Ephydatia muelleri,0.056818182,0,0,0,0,0,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Porifera,Porifera X,Demospongiae,Ephydatia,Ephydatia cooperensis,0,0.037707391,0,0,0,0,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Rotifera,Rotifera X,Rotifera XX,Adineta,Adineta vaga,0,0,0,0,0,0,0,0,0.124812781
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Rotifera,Rotifera X,Rotifera XX,Asplanchna,Asplanchna brightwellii,0,0,0,0,0,0.197099817,0,0,0.024962556
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Rotifera,Rotifera X,Rotifera XX,Asplanchnopus,Asplanchnopus dahlgreni,0,0,0,0,0,0.197099817,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Rotifera,Rotifera X,Rotifera XX,Brachionus,Brachionus calyciflorus,0.397727273,0,0,0,0,0.014078558,0,0,0.049925112
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Rotifera,Rotifera X,Rotifera XX,Brachionus,Brachionus urceolaris,0.085227273,0,0,0,0,0,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Rotifera,Rotifera X,Rotifera XX,Brachionus,Brachionus plicatilis,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Rotifera,Rotifera X,Rotifera XX,Conochilus,Conochilus hippocrepis,0.142045455,0,0,0,0,1.013656202,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Rotifera,Rotifera X,Rotifera XX,Conochilus,Conochilus unicornis,0,0,0,0,0,0.056314233,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Rotifera,Rotifera X,Rotifera XX,Eothinia,Eothinia elongata,0,0,0,0,0,0.014078558,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Rotifera,Rotifera X,Rotifera XX,Epiphanes,Epiphanes senta,0,0,0,0,0,0,0,0,0.174737893
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Rotifera,Rotifera X,Rotifera XX,Euchlanis,Euchlanis alata,0.028409091,0,0,0,0,0.056314233,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Rotifera,Rotifera X,Rotifera XX,Keratella,Keratella quadrata,0,0.075414781,0,0,0,0,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Rotifera,Rotifera X,Rotifera XX,Limnias,Limnias ceratophylli,0.028409091,0,0,0,0,0,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Rotifera,Rotifera X,Rotifera XX,Lindia,Lindia torulosa,0.028409091,0,0,0,0,0.014078558,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Rotifera,Rotifera X,Rotifera XX,Philodina,Philodina citrina,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Rotifera,Rotifera X,Rotifera XX,Ploesoma,Ploesoma hudsoni,0,0,0,0,0,0.1689427,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Rotifera,Rotifera X,Rotifera XX,Polyarthra,Polyarthra remata,0,0,0,0,0,0.154864142,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Rotifera,Rotifera X,Rotifera XX,Rotaria,Rotaria rotatoria,0.113636364,0,0,0,0,0.028157117,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Rotifera,Rotifera X,Rotifera XX,Rotifera XXX,XXX sp.,2.102272727,0.037707391,0,0,2.142857143,0.197099817,1.19047619,0,0.099850225
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Rotifera,Rotifera X,Rotifera XX,Sinantherina,Sinantherina ariprepes,0,0,0,0,0,0.042235675,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Rotifera,Rotifera X,Rotifera XX,Synchaeta,Synchaeta tremula/oblonga,0.113636364,0,0,0,0,0.422356751,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Rotifera,Rotifera X,Rotifera XX,Testudinella,Testudinella patina,0,0,0,0,0,0.014078558,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Rotifera,Rotifera X,Rotifera XX,Testudinella,Testudinella sp.,0,0,0,0,0,0.08447135,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Rotifera,Rotifera X,Rotifera XX,Trichocerca,Trichocerca elongata,0,0,0,0,0,0.014078558,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Rotifera,Rotifera X,Rotifera XX,Trichocerca,Trichocerca tenuior,0,0,0,0,0,0.014078558,0,0,0
+Eukaryota,Obazoa,Opisthokonta,Metazoa,Tardigrada,Tardigrada X,Tardigrada XX,Isohypsibius,Isohypsibius granulifer,0,0,0,0,0,0,0.595238095,0,0
+Eukaryota,TSAR,Alveolata,Apicomplexa,Gregarinomorphea,Eugregarinorida,Eugregarinorida EUG3,Eugregarinorida EUG3 X,X sp.,0,0,0,0,0,0,0,0,0.174737893
+Eukaryota,TSAR,Alveolata,Apicomplexa,Gregarinomorphea,Eugregarinorida,Gregarinidae,Leidyana,Leidyana sp.,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,TSAR,Alveolata,Apicomplexa,Gregarinomorphea,Neogregarinorida,Actinocephalidae,Monocystis,Monocystis agilis,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,TSAR,Alveolata,Apicomplexa,Gregarinomorphea,Neogregarinorida,Actinocephalidae,Monocystis,Monocystis sp.,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,TSAR,Alveolata,Chrompodellids,Colpodellidea,Colpodellida,Alphamonaceae,Alphamonas,Alphamonas sp.,0,1.960784314,0,6.566604128,0,0,0,0.653594771,0.149775337
+Eukaryota,TSAR,Alveolata,Chrompodellids,Colpodellidea,Colpodellida,Colpodellida CHR1,Colpodellida CHR1 X,X sp.,0.454545455,3.280542986,45.3125,3.939962477,0,4.561452907,2.976190476,31.69934641,0.948577134
+Eukaryota,TSAR,Alveolata,Ciliophora,Colpodea,Colpodea X,Bursariomorphida,Bursariomorphida X,X sp.,0,0.075414781,0,0,0,0,0,0,0
+Eukaryota,TSAR,Alveolata,Ciliophora,Colpodea,Colpodea X,Colpodida,Pseudoplatyophrya,Pseudoplatyophrya nana,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,TSAR,Alveolata,Ciliophora,Colpodea,Colpodea X,Cyrtolophosidida,Apocyrtolophosis,Apocyrtolophosis sp.,0,0,0,0,0,0.014078558,0,0,0
+Eukaryota,TSAR,Alveolata,Ciliophora,CONThreeP,CONThreeP X,CONThreeP XX,Askenasia,Askenasia sp.,0.255681818,0,0,0,0.714285714,0.183021259,0,0,0
+Eukaryota,TSAR,Alveolata,Ciliophora,CONThreeP,CONThreeP X,CONThreeP XX,CONThreeP XXX,XXX sp.,0.028409091,0.150829563,0,0,0,0,0,0,0
+Eukaryota,TSAR,Alveolata,Ciliophora,Heterotrichea,Heterotrichea X,Condylostomatidae,Condylostomides,Condylostomides sp.,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,TSAR,Alveolata,Ciliophora,Heterotrichea,Heterotrichea X,Spirostomidae,Spirostomum,Spirostomum caudatum,0.056818182,0,0,0,0,0,0,0,0
+Eukaryota,TSAR,Alveolata,Ciliophora,Heterotrichea,Heterotrichea X,Spirostomidae,Spirostomum,Spirostomum sp.,0,0,0,0,0,0,0.595238095,0,0
+Eukaryota,TSAR,Alveolata,Ciliophora,Heterotrichea,Heterotrichea X,Spirostomidae,Spirostomum,Spirostomum subtilis,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,TSAR,Alveolata,Ciliophora,Heterotrichea,Heterotrichea X,Stentoridae,Stentor,Stentor polymorphus,0.142045455,0,0,0.750469043,0,0,0,0,0
+Eukaryota,TSAR,Alveolata,Ciliophora,Heterotrichea,Heterotrichea X,Stentoridae,Stentor,Stentor roeselii,0.056818182,0.075414781,0,0,0,0,0,0,0
+Eukaryota,TSAR,Alveolata,Ciliophora,Heterotrichea,Heterotrichea X,Stentoridae,Stentor,Stentor sp.,0.056818182,0,0,0,0,0.014078558,0,0,0.149775337
+Eukaryota,TSAR,Alveolata,Ciliophora,Karyorelictea,Karyorelictea X,Loxodidae,Loxodes,Loxodes sp.,0,0.075414781,0,0,0,0,0,0,0
+Eukaryota,TSAR,Alveolata,Ciliophora,Litostomatea,Haptoria 5,Pleurostomatida,Amphileptus,Amphileptus litonotiformis,0.028409091,0,0,0,0,0,0,0,0
+Eukaryota,TSAR,Alveolata,Ciliophora,Litostomatea,Haptoria 5,Pleurostomatida,Pleurostomatida X,X sp.,0,0.037707391,0,0,0,0.08447135,0,0,0
+Eukaryota,TSAR,Alveolata,Ciliophora,Litostomatea,Haptoria 6,Lacrymariidae,Lacrymaria,Lacrymaria marina,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,TSAR,Alveolata,Ciliophora,Litostomatea,Haptoria 6,Lacrymariidae,Phialina,Phialina salinarum,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,TSAR,Alveolata,Ciliophora,Litostomatea,Litostomatea X,Litostomatea XX,Cultellothrix,Cultellothrix lionotiformis,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,TSAR,Alveolata,Ciliophora,Litostomatea,Rhynchostomatia,Tracheliidae,Trachelius,Trachelius sp.,0.965909091,0,0,0,0,0,0,0,0
+Eukaryota,TSAR,Alveolata,Ciliophora,Litostomatea,Rhynchostomatia,Tracheliidae,Trachelius,Trachelius ovum,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,TSAR,Alveolata,Ciliophora,Oligohymenophorea,Hymenostomatia,Glaucomidae,Glaucoma,Glaucoma sp.,0.028409091,0,0,0,0,0,0,0,0
+Eukaryota,TSAR,Alveolata,Ciliophora,Oligohymenophorea,Hymenostomatia,Glaucomidae,Glaucoma,Glaucoma scintillans,0,0,0,0,0,0,0,0,0.174737893
+Eukaryota,TSAR,Alveolata,Ciliophora,Oligohymenophorea,Hymenostomatia,Ophryoglenida,Ichthyophthirius,Ichthyophthirius multifiliis,0.028409091,0,0,0,0,0,0,0,0.074887668
+Eukaryota,TSAR,Alveolata,Ciliophora,Oligohymenophorea,Hymenostomatia,Ophryoglenida,Ophryoglena,Ophryoglena catenula,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,TSAR,Alveolata,Ciliophora,Oligohymenophorea,Hymenostomatia,Tetrahymenida,Tetrahymena,Tetrahymena capricornis,0,0,0,0,0,0,0,0,0.099850225
+Eukaryota,TSAR,Alveolata,Ciliophora,Oligohymenophorea,Hymenostomatia,Tetrahymenida,Tetrahymena,Tetrahymena corlissi,0,0,0,0,0,0,0,0,0.149775337
+Eukaryota,TSAR,Alveolata,Ciliophora,Oligohymenophorea,Hymenostomatia,Tetrahymenida,Tetrahymena,Tetrahymena empidokyrea,0,0,0,0,0,0,0,0,0.124812781
+Eukaryota,TSAR,Alveolata,Ciliophora,Oligohymenophorea,Hymenostomatia,Tetrahymenida,Tetrahymena,Tetrahymena hegewischi,0,0,0,0,0,0,0,0,0.049925112
+Eukaryota,TSAR,Alveolata,Ciliophora,Oligohymenophorea,Hymenostomatia,Tetrahymenida,Tetrahymena,Tetrahymena pigmentosa,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,TSAR,Alveolata,Ciliophora,Oligohymenophorea,Hymenostomatia,Tetrahymenida,Tetrahymena,Tetrahymena vorax,0,0,0,0,0,0,0,0,0.049925112
+Eukaryota,TSAR,Alveolata,Ciliophora,Oligohymenophorea,Hymenostomatia,Tetrahymenida,Tetrahymenida X,X sp.,0,0.075414781,0,0,0,0.014078558,0,0,0.124812781
+Eukaryota,TSAR,Alveolata,Ciliophora,Oligohymenophorea,OLIGO4,OLIGO4 X,OLIGO4 XX,XX sp.,0,0.037707391,0,0,0,0,0,0,0.024962556
+Eukaryota,TSAR,Alveolata,Ciliophora,Oligohymenophorea,Oligohymenophorea X,Oligohymenophorea XX,Dexiotricha,Dexiotricha granulosa,0,0,0,0,0,0,0,0,0.049925112
+Eukaryota,TSAR,Alveolata,Ciliophora,Oligohymenophorea,Oligohymenophorea X,Oligohymenophorea XX,Oligohymenophorea XXX,XXX sp.,0,0,0,0,0,0,0,0,0.049925112
+Eukaryota,TSAR,Alveolata,Ciliophora,Oligohymenophorea,Peniculia,Frontoniidae 2,Frontoniidae 2 X,X sp.,0,0,0.78125,0,0,0,0,0,0.049925112
+Eukaryota,TSAR,Alveolata,Ciliophora,Oligohymenophorea,Peniculia,Frontoniidae-1,Frontonia-1,Frontonia leucas,0.056818182,0,0,0,0,0,0.595238095,0,0.124812781
+Eukaryota,TSAR,Alveolata,Ciliophora,Oligohymenophorea,Peniculia,Frontoniidae-1,Frontonia-1,Frontonia paramagna,0,0,0,0,0,0,0,0,0.099850225
+Eukaryota,TSAR,Alveolata,Ciliophora,Oligohymenophorea,Peniculia,Parameciidae,Paramecium,Paramecium caudatum,0.028409091,0,0,0,0,0,0,0,0.274588118
+Eukaryota,TSAR,Alveolata,Ciliophora,Oligohymenophorea,Peniculia,Parameciidae,Paramecium,Paramecium bursaria,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,TSAR,Alveolata,Ciliophora,Oligohymenophorea,Peritrichia 1,Urceolariidae,Urceolaria,Urceolaria korschelti,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,TSAR,Alveolata,Ciliophora,Oligohymenophorea,Peritrichia 2,Sessilida,Ophrydium,Ophrydium versatile,0,0,0,0,0,0,0,0,0.074887668
+Eukaryota,TSAR,Alveolata,Ciliophora,Oligohymenophorea,Peritrichia 2,Sessilida,Sessilida X,X sp.,0.3125,0.150829563,0,0.187617261,0,0,0,0,0.024962556
+Eukaryota,TSAR,Alveolata,Ciliophora,Oligohymenophorea,Peritrichia 2,Sessilida,Vorticella,Vorticella convallaria,0.028409091,0,0,0,0,0,0,0,0
+Eukaryota,TSAR,Alveolata,Ciliophora,Oligohymenophorea,Peritrichia 2,Sessilida,Vorticella,Vorticella gracilis,0.028409091,0,0,0,0,0,0,0,0
+Eukaryota,TSAR,Alveolata,Ciliophora,Oligohymenophorea,Peritrichia 2,Sessilida,Vorticella,Vorticella sp.,0.028409091,0.075414781,0,0,0,0.140785584,0,0,0.074887668
+Eukaryota,TSAR,Alveolata,Ciliophora,Oligohymenophorea,Peritrichia 2,Sessilida,Vorticella,Vorticella campanulla,0,0,0.78125,0,0,0.014078558,0,0,0.099850225
+Eukaryota,TSAR,Alveolata,Ciliophora,Oligohymenophorea,Peritrichia 2,Sessilida,Vorticellides,Vorticellides sp.,0.056818182,0.263951735,0,0,0,0.014078558,0,0,0.049925112
+Eukaryota,TSAR,Alveolata,Ciliophora,Oligohymenophorea,Scuticociliatia 2,Histiobalantiidae,Histiobalantium,Histiobalantium natans,0,0.037707391,0,0,0,0,0,0,0
+Eukaryota,TSAR,Alveolata,Ciliophora,Oligohymenophorea,Scuticociliatia 2,Pleuronematida,Peniculistoma,Peniculistoma mytili,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,TSAR,Alveolata,Ciliophora,Oligohymenophorea,Scuticociliatia 2,Pleuronematida,Pleuronematida X,X sp.,0,0,2.34375,0,0,0,0,0,0.049925112
+Eukaryota,TSAR,Alveolata,Ciliophora,Oligohymenophorea,Scuticociliatia 2,Scuticociliatia 2 X,Cyclidium 3,Cyclidium glaucoma,0.056818182,0,0,0,0,0,0,0,0.024962556
+Eukaryota,TSAR,Alveolata,Ciliophora,Oligohymenophorea,Scuticociliatia 2,Scuticociliatia 2 X,Cyclidium 3,Cyclidium varibonneti,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,TSAR,Alveolata,Ciliophora,Oligohymenophorea,Scuticociliatia 2,Scuticociliatia 2 X,Protocyclidium,Protocyclidium citrullus,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,TSAR,Alveolata,Ciliophora,Phyllopharyngea,Cyrtophoria 4,Chilodonellidae,Chilodonella,Chilodonella sp.,0,0.037707391,0,0,0,0,0,0,0
+Eukaryota,TSAR,Alveolata,Ciliophora,Phyllopharyngea,Cyrtophoria 4,Chilodonellidae,Chilodonellidae X,X sp.,0,0,0,0,0,0.070392792,1.19047619,0,0
+Eukaryota,TSAR,Alveolata,Ciliophora,Phyllopharyngea,Cyrtophoria 4,Chilodonellidae,Phascolodon,Phascolodon vorticella,0,0.037707391,0,0,0,0,0,0,0
+Eukaryota,TSAR,Alveolata,Ciliophora,Phyllopharyngea,Suctoria,Suctoria X,Suctoria XX,XX sp.,0,0,0,0,0,0,0.595238095,0,0
+Eukaryota,TSAR,Alveolata,Ciliophora,Phyllopharyngea,Suctoria,Tokophryidae,Tokophrya,Tokophrya infusionum,0.028409091,0,0,0,0,0,0,0,0.049925112
+Eukaryota,TSAR,Alveolata,Ciliophora,Prostomatea,Prorodontida,Urotrichidae,Halodinium,Halodinium verrucatum,0.028409091,0,0,0.187617261,0,0,0,0,0
+Eukaryota,TSAR,Alveolata,Ciliophora,Prostomatea,Prorodontida,Urotrichidae,Urotricha,Urotricha sp.,0.113636364,0,0,0.750469043,2.142857143,0,0,0,0
+Eukaryota,TSAR,Alveolata,Ciliophora,Prostomatea 1,Prostomatea 1 X,Colepidae,Coleps,Coleps nolandi,0.028409091,0,0,0,0,0,0,0,0
+Eukaryota,TSAR,Alveolata,Ciliophora,Prostomatea 1,Prostomatea 1 X,Colepidae,Coleps,Coleps viridis,0.028409091,0,0,0,0,0,0,0,0
+Eukaryota,TSAR,Alveolata,Ciliophora,Prostomatea 1,Prostomatea 1 X,Colepidae,Coleps,Coleps amphacanthus,0,0.037707391,0,0,0,0,0,0,0
+Eukaryota,TSAR,Alveolata,Ciliophora,Prostomatea 1,Prostomatea 1 X,Colepidae,Coleps 1,1 sp.,0.028409091,0.150829563,0,0,0,0,0,0,0
+Eukaryota,TSAR,Alveolata,Ciliophora,Prostomatea 2,Prostomatea 2 X,Placidae,Placus,Placus salinus,0,0.037707391,0,0,0,0,0,0,0
+Eukaryota,TSAR,Alveolata,Ciliophora,Prostomatea 3,Prostomatea 3 X,Holophryidae,Holophryidae X,X sp.,0.028409091,0.113122172,0,0,0,0,5.357142857,0,0
+Eukaryota,TSAR,Alveolata,Ciliophora,Prostomatea 3,Prostomatea 3 X,Holophryidae,Prorodon,Prorodon teres,0,0.037707391,0,0,0,0,0,0,0.024962556
+Eukaryota,TSAR,Alveolata,Ciliophora,Spirotrichea,Choreotrichida,Choreotrichida X,Choreotrichida XX,XX sp.,0,0,0,0,0,0.014078558,0,0,0
+Eukaryota,TSAR,Alveolata,Ciliophora,Spirotrichea,Choreotrichida,Strobilidiidae,Rimostrombidium,Rimostrombidium sp.,0.113636364,0,0.78125,0,0,0.08447135,0,0.980392157,0.199700449
+Eukaryota,TSAR,Alveolata,Ciliophora,Spirotrichea,Choreotrichida,Strobilidiidae,Strobilidiidae X,X sp.,1.448863636,0.037707391,0,0.938086304,0,0.028157117,0,0,0.424363455
+Eukaryota,TSAR,Alveolata,Ciliophora,Spirotrichea,Euplotia,Aspidiscidae,Aspidisca,Aspidisca sp.,0.028409091,0.188536953,0,0,0,0,0,0,0
+Eukaryota,TSAR,Alveolata,Ciliophora,Spirotrichea,Euplotia,Euplotidae,Euplotes,Euplotes daidaleos,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,TSAR,Alveolata,Ciliophora,Spirotrichea,Hypotrichia,Halteriidae,Halteriidae X,X sp.,5.426136364,1.621417798,0,0,0,5.082359566,0.595238095,0,0.624063904
+Eukaryota,TSAR,Alveolata,Ciliophora,Spirotrichea,Hypotrichia,Holostichidae,Holosticha,Holosticha diademata,0,0.037707391,0,0,0,0.028157117,0,0,0
+Eukaryota,TSAR,Alveolata,Ciliophora,Spirotrichea,Hypotrichia,Hypotrichia X,Hypotrichia XX,XX sp.,0.369318182,0.263951735,0,0.187617261,0,0.464592426,0,1.307189542,6.714927609
+Eukaryota,TSAR,Alveolata,Ciliophora,Spirotrichea,Hypotrichia,Hypotrichia X,Perisincirra,Perisincirra paucicirrata,0,0,0,0,0,0,0,0,0.049925112
+Eukaryota,TSAR,Alveolata,Ciliophora,Spirotrichea,Hypotrichia,Oxytrichidae,Gastrostyla,Gastrostyla steinii,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,TSAR,Alveolata,Ciliophora,Spirotrichea,Hypotrichia,Oxytrichidae,Oxytricha,Oxytricha sp.,0,0,0,0,0,0.014078558,0,0,0
+Eukaryota,TSAR,Alveolata,Ciliophora,Spirotrichea,Hypotrichia,Oxytrichidae,Oxytricha,Oxytricha granulifera,0,0,0,0,0,0,0,0,0.074887668
+Eukaryota,TSAR,Alveolata,Ciliophora,Spirotrichea,Hypotrichia,Oxytrichidae,Oxytricha,Oxytricha longa,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,TSAR,Alveolata,Ciliophora,Spirotrichea,Hypotrichia,Oxytrichidae,Oxytrichidae X,X sp.,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,TSAR,Alveolata,Ciliophora,Spirotrichea,Hypotrichia,Oxytrichidae,Paraurostyla,Paraurostyla weissei,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,TSAR,Alveolata,Ciliophora,Spirotrichea,Hypotrichia,Oxytrichidae,Sterkiella,Sterkiella nova,0,0,0,0,0,0,0,0,0.049925112
+Eukaryota,TSAR,Alveolata,Ciliophora,Spirotrichea,Hypotrichia,Oxytrichidae,Sterkiella,Sterkiella sp.,0,0,0,0,0,0,0,0,0.124812781
+Eukaryota,TSAR,Alveolata,Ciliophora,Spirotrichea,Hypotrichia,Oxytrichidae,Stichotrichia,Stichotrichia sp.,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,TSAR,Alveolata,Ciliophora,Spirotrichea,Hypotrichia,Oxytrichidae,Stylonychia,Stylonychia pustulata,0.085227273,0,0,0,0,0.098549908,0,0,0
+Eukaryota,TSAR,Alveolata,Ciliophora,Spirotrichea,Hypotrichia,Oxytrichidae,Stylonychia,Stylonychia lemnae,0,0,0,0,0,0,0,0,0.099850225
+Eukaryota,TSAR,Alveolata,Ciliophora,Spirotrichea,Hypotrichia,Oxytrichidae,Stylonychia,Stylonychia sp.,0,0,0,0,0,0,0,0,0.049925112
+Eukaryota,TSAR,Alveolata,Ciliophora,Spirotrichea,Hypotrichia,Urostylidae,Uroleptus,Uroleptus piscis,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,TSAR,Alveolata,Ciliophora,Spirotrichea,Oligotrichida,Oligotrichida X,Oligotrichida XX,XX sp.,0.028409091,0,0,0,0,0.014078558,0,0,0.024962556
+Eukaryota,TSAR,Alveolata,Ciliophora,Spirotrichea,Oligotrichida,Pelagostrombidiidae,Pelagostrombidiidae X,X sp.,0.085227273,0.150829563,0,0,0,0.126707025,0,0,0.424363455
+Eukaryota,TSAR,Alveolata,Ciliophora,Spirotrichea,Oligotrichida,Strombidiidae,Strombidiidae X,X sp.,0,0.037707391,0,0,0,0,0,0,0.574138792
+Eukaryota,TSAR,Alveolata,Dinoflagellata,Dinophyceae,Dinophyceae X,Dinophyceae XX,Dinophyceae XXX,XXX sp.,0,0.037707391,0,0,0,0,0,0,0
+Eukaryota,TSAR,Alveolata,Dinoflagellata,Dinophyceae,Peridiniales,Thoracosphaeraceae,Scrippsiella,Scrippsiella sp.,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,TSAR,Alveolata,Dinoflagellata,Dinophyceae,Peridiniales,Thoracosphaeraceae,Thoracosphaeraceae X,X sp.,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,TSAR,Alveolata,Perkinsea,Perkinsea X,Perkinsea XX,Perkinsea XXX,Perkinsea XXXX,XXXX sp.,0,0.037707391,0,0,0,0,0,0,0
+Eukaryota,TSAR,Rhizaria,Cercozoa,Cercozoa X,Cercozoa XX,Cercozoa XXX,Cercozoa XXXX,XXXX sp.,0.113636364,0,0,0,0,0.014078558,0,0,0
+Eukaryota,TSAR,Rhizaria,Cercozoa,Endomyxa,Vampyrellida,Leptophryidae,Leptophryidae X,X sp.,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,TSAR,Rhizaria,Cercozoa,Endomyxa-Phytomyxea,Plasmodiophorida,Plasmodiophorida X,Spongospora,Spongospora sp.,0,0,0,0,0,0.014078558,0,0,0.024962556
+Eukaryota,TSAR,Rhizaria,Cercozoa,Filosa-Granofilosea,Filosa-Granofilosea X,Novel-Gran-234,Novel-Gran-234 X,X sp.,0,0.037707391,0,0,0,0,0,0,0
+Eukaryota,TSAR,Rhizaria,Cercozoa,Filosa-Imbricatea,Filosa-Imbricatea X,Novel-clade-2,Novel-clade-2 X,X sp.,0.056818182,0,0,0,0,0.028157117,0,0,0
+Eukaryota,TSAR,Rhizaria,Cercozoa,Filosa-Imbricatea,Marimonadida,Marimonadida X,Marimonadida XX,XX sp.,0.028409091,0,0,0,0,0,0,0,0
+Eukaryota,TSAR,Rhizaria,Cercozoa,Filosa-Imbricatea,Spongomonadida,Spongomonadidae,Spongomonas,Spongomonas sp.,0.056818182,0,0,0,0,0,0,0,0
+Eukaryota,TSAR,Rhizaria,Cercozoa,Filosa-Imbricatea,Thaumatomonadida,Peregriniidae,Peregrinia,Peregrinia sp.,0.113636364,0.037707391,0,0,0,0,0,0,0
+Eukaryota,TSAR,Rhizaria,Cercozoa,Filosa-Sarcomonadea,Cercomonadida,Cercomonadidae,Cercomonadidae X,X sp.,0,0.037707391,0,0,0,0,0,0,0
+Eukaryota,TSAR,Rhizaria,Cercozoa,Filosa-Sarcomonadea,Cercomonadida,Cercomonadidae,Cercomonas,Cercomonas sp.,0,0.037707391,0,0,0,0,0,0,0
+Eukaryota,TSAR,Rhizaria,Cercozoa,Filosa-Sarcomonadea,Glissomonadida,Allapsidae,Allantion,Allantion sp.,0,0,0,0,0,0,0,0,0.049925112
+Eukaryota,TSAR,Rhizaria,Cercozoa,Filosa-Sarcomonadea,Glissomonadida,Allapsidae,Allapsidae X,X sp.,0.028409091,0.301659125,0,0.187617261,0,0,2.380952381,0,0
+Eukaryota,TSAR,Rhizaria,Cercozoa,Filosa-Sarcomonadea,Glissomonadida,Allapsidae,Group-Te,Te sp.,0,0.037707391,0,0,0,0,1.785714286,0,0
+Eukaryota,TSAR,Rhizaria,Cercozoa,Filosa-Sarcomonadea,Glissomonadida,Allapsidae,Orciraptor,Orciraptor agilis,0,0.188536953,0,0,0,0,0,0,0
+Eukaryota,TSAR,Rhizaria,Cercozoa,Filosa-Sarcomonadea,Glissomonadida,Bodomorphidae,Bodomorpha,Bodomorpha minima,0.113636364,0.527903469,0,0,0,0.042235675,0,0,0
+Eukaryota,TSAR,Rhizaria,Cercozoa,Filosa-Sarcomonadea,Glissomonadida,Glissomonadida X,Glissomonadida XX,XX sp.,0,0.037707391,0,0,0,0,0,0,0
+Eukaryota,TSAR,Rhizaria,Cercozoa,Filosa-Sarcomonadea,Glissomonadida,Sandonidae,Flectomonas,Flectomonas ekelundi,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,TSAR,Rhizaria,Cercozoa,Filosa-Sarcomonadea,Glissomonadida,Sandonidae,Sandona,Sandona sp.,0,0.075414781,0,0,0,0,0,0,0
+Eukaryota,TSAR,Rhizaria,Cercozoa,Filosa-Sarcomonadea,Glissomonadida,Sandonidae,Sandona,Sandona aporians,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,TSAR,Rhizaria,Cercozoa,Filosa-Sarcomonadea,Glissomonadida,Sandonidae,Sandonidae Clade-N/F-A,N/F-A sp.,0,0,0,0,0,0.014078558,0,0,0
+Eukaryota,TSAR,Rhizaria,Cercozoa,Filosa-Sarcomonadea,Glissomonadida,Sandonidae,Sandonidae X,X sp.,0.028409091,0.075414781,0,0.187617261,0.714285714,0,2.380952381,0,0
+Eukaryota,TSAR,Rhizaria,Cercozoa,Filosa-Sarcomonadea,Pansomonadida,Agitatidae,Agitatidae X,X sp.,0,0.377073906,0,0,0,0,0,0,0.124812781
+Eukaryota,TSAR,Rhizaria,Cercozoa,Filosa-Sarcomonadea,Pansomonadida,Pansomonadida X,Pansomonadida XX,XX sp.,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,TSAR,Rhizaria,Cercozoa,Filosa-Thecofilosea,Cryomonadida,Cryomonadida X,Cryomonadida XX,XX sp.,0.397727273,0,0,0,0,0,0,0,0
+Eukaryota,TSAR,Rhizaria,Cercozoa,Filosa-Thecofilosea,Cryomonadida,Protaspa-lineage,Protaspa-lineage X,X sp.,1.534090909,0,0,0,0,0,0,0,0
+Eukaryota,TSAR,Rhizaria,Cercozoa,Filosa-Thecofilosea,Cryomonadida,Rhogostoma-lineage,Rhogostoma,Rhogostoma epiphylla,0,0,0,0,0,0.014078558,0,0,0
+Eukaryota,TSAR,Rhizaria,Cercozoa,Filosa-Thecofilosea,Cryomonadida,Rhogostoma-lineage,Rhogostoma-lineage X,X sp.,0.255681818,0.037707391,0,0,0.714285714,0,0,0,0.024962556
+Eukaryota,TSAR,Rhizaria,Cercozoa,Filosa-Thecofilosea,Filosa-Thecofilosea X,Filosa-Thecofilosea XX,Filosa-Thecofilosea XXX,XXX sp.,0.085227273,0,0,0,0,0,0,0,0
+Eukaryota,TSAR,Rhizaria,Cercozoa,Filosa-Thecofilosea,Filosa-Thecofilosea X,Mataza-lineage,Mataza-lineage X,X sp.,0.142045455,0,0,0,0,0,0,0,0
+Eukaryota,TSAR,Rhizaria,Cercozoa,Filosa-Thecofilosea,Tectofilosida,Pseudodifflugiidae,Pseudodifflugiidae X,X sp.,0.028409091,0.037707391,0,0,0,0.014078558,0,0,0.024962556
+Eukaryota,TSAR,Rhizaria,Cercozoa,Filosa-Thecofilosea,Tectofilosida,Tectofilosida X,Fisculla,Fisculla margaritae,0,0.075414781,0,0,0,0,0,0,0
+Eukaryota,TSAR,Rhizaria,Cercozoa,Novel-clade-10-12,Novel-clade-10,Novel-clade-10 X,Novel-clade-10 XX,XX sp.,0.113636364,0,0.78125,0.375234522,0,0,0,24.83660131,1.697453819
+Eukaryota,TSAR,Rhizaria,Cercozoa,Novel-clade-10-12,Novel-clade-12,NC12B-lineage,NC12B-lineage X,X sp.,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,TSAR,Rhizaria,Cercozoa,Novel-clade-10-12,Tremulida,Tremulidae,Tremula,Tremula longifila,0,0.037707391,0,0,0,0,0,0,0
+Eukaryota,TSAR,Stramenopiles,Bigyra,Bicoecea,Bicoecales,Bicoecaceae,Bicoecaceae X,X sp.,0.255681818,0,0,0,0,0,0,0,0
+Eukaryota,TSAR,Stramenopiles,Bigyra,Bicoecea,Pseudodendromonadales,Pseudodendromonadales X,Pseudodendromonadales XX,XX sp.,0.056818182,0.037707391,0,0,0,0,0,0,0.049925112
+Eukaryota,TSAR,Stramenopiles,Bigyra,Bicoecea,Pseudodendromonadales,Pseudodendromonadales X,Siluania,Siluania monomastiga,0.028409091,0,0,0,0,0,0,0,0
+Eukaryota,TSAR,Stramenopiles,Bigyra,Opalozoa,Opalozoa X,MAST-12,MAST-12A,MAST-12A sp.,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,TSAR,Stramenopiles,Bigyra,Opalozoa,Opalozoa X,MAST-12,MAST-12C,MAST-12C sp.,0.085227273,0.113122172,0,0,0,0.014078558,0,1.633986928,0.099850225
+Eukaryota,TSAR,Stramenopiles,Bigyra,Sagenista,Labyrinthulomycetes,Amphifilaceae,Amphifilaceae X,X sp.,0,0.037707391,0,0,0,0,0,0,0
+Eukaryota,TSAR,Stramenopiles,Bigyra,Sagenista,Labyrinthulomycetes,Amphifilaceae,Fibrophrys,Fibrophrys sp.,0,0,0,0,0,0,0,0,0.224663005
+Eukaryota,TSAR,Stramenopiles,Bigyra,Sagenista,Labyrinthulomycetes,Thraustochytriaceae,Thraustochytriaceae LAB18,LAB18 sp.,0.028409091,0,0,0,0,0,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Bacillariophyceae,Achnanthales,Achnanthidiaceae,Planothidium,Planothidium caputium,0.028409091,0,0,0,0,0.014078558,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Bacillariophyceae,Achnanthales,Cocconeidaceae,Cocconeis,Cocconeis pediculus,0,0,0,0,0,0.014078558,0,0,0.024962556
+Eukaryota,TSAR,Stramenopiles,Gyrista,Bacillariophyceae,Bacillariales,Bacillariaceae,Bacillaria,Bacillaria paxillifer,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,TSAR,Stramenopiles,Gyrista,Bacillariophyceae,Bacillariales,Bacillariaceae,Nitzschia,Nitzschia linearis,0.596590909,3.205128205,0,0,0,0.1689427,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Bacillariophyceae,Bacillariales,Bacillariaceae,Nitzschia,Nitzschia sigmoidea,0.028409091,0.678733032,0,0,0,0.225256934,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Bacillariophyceae,Bacillariales,Bacillariaceae,Nitzschia,Nitzschia dubiiformis,0,0.075414781,0,0,0,0.014078558,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Bacillariophyceae,Bacillariales,Bacillariaceae,Nitzschia,Nitzschia frustulum,0,0.075414781,0,0,0,0,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Bacillariophyceae,Bacillariales,Bacillariaceae,Nitzschia,Nitzschia dissipata,0,0,0,0,0,0.08447135,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Bacillariophyceae,Bacillariales,Bacillariaceae,Nitzschia,Nitzschia draveillensis,0,0,0,0,0,0.126707025,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Bacillariophyceae,Bacillariales,Bacillariaceae,Nitzschia,Nitzschia inconspicua,0,0,0,0,0,0.014078558,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Bacillariophyceae,Bacillariales,Bacillariaceae,Nitzschia,Nitzschia palea,0,0,0,0,0,0.028157117,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Bacillariophyceae,Bacillariales,Bacillariaceae,Nitzschia,Nitzschia recta,0,0,0,0,0,0.014078558,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Bacillariophyceae,Bacillariales,Bacillariaceae,Nitzschia,Nitzschia schefterae,0,0,0,0,0,0.014078558,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Bacillariophyceae,Bacillariales,Bacillariaceae,Nitzschia,Nitzschia sp.,0,0,0,0,0,0.028157117,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Bacillariophyceae,Bacillariales,Bacillariaceae,Nitzschia,Nitzschia supralitorea,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,TSAR,Stramenopiles,Gyrista,Bacillariophyceae,Bacillariales,Bacillariaceae,Psammodictyon,Psammodictyon sp.,0,0.037707391,0,0,0,0,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Bacillariophyceae,Bacillariales,Bacillariaceae,Psammodictyon,Psammodictyon constrictum,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,TSAR,Stramenopiles,Gyrista,Bacillariophyceae,Bacillariophyceae X,Bacillariophyceae XX,Bacillariophyceae XXX,XXX sp.,0,0,0,0,0,0.506828101,0,0,0.224663005
+Eukaryota,TSAR,Stramenopiles,Gyrista,Bacillariophyceae,Cymbellales,Cymbellaceae,Cymbella,Cymbella cistula,0,0,0,0,0,0.380121076,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Bacillariophyceae,Cymbellales,Cymbellaceae,Cymbella,Cymbella helvetica,0,0,0,0,0,0.337885401,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Bacillariophyceae,Cymbellales,Cymbellaceae,Cymbella,Cymbella proxima,0,0,0,0,0,0.154864142,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Bacillariophyceae,Cymbellales,Cymbellaceae,Cymbella,Cymbella tumida,0,0,0,0,0,0.042235675,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Bacillariophyceae,Cymbellales,Cymbellaceae,Cymbella,Cymbella halophila,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,TSAR,Stramenopiles,Gyrista,Bacillariophyceae,Cymbellales,Cymbellaceae,Cymbella,Cymbella sp.,0,0,0,0,0,0,0,0,0.049925112
+Eukaryota,TSAR,Stramenopiles,Gyrista,Bacillariophyceae,Cymbellales,Gomphonemataceae,Encyonema,Encyonema sp.,0,0,0,0,0,0.028157117,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Bacillariophyceae,Cymbellales,Gomphonemataceae,Gomphonema,Gomphonema parvulum,0,0.037707391,0,0,0,0.351963959,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Bacillariophyceae,Cymbellales,Gomphonemataceae,Gomphonema,Gomphonema acuminatum,0,0,0,0,0,0.056314233,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Bacillariophyceae,Cymbellales,Gomphonemataceae,Gomphonema,Gomphonema affine,0,0,0,0,0,0.028157117,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Bacillariophyceae,Cymbellales,Gomphonemataceae,Gomphonema,Gomphonema productum,0,0,0,0,0,0.098549908,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Bacillariophyceae,Cymbellales,Gomphonemataceae,Gomphonema,Gomphonema pumilum,0,0,0,0,0,0.028157117,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Bacillariophyceae,Cymbellales,Gomphonemataceae,Gomphonema,Gomphonema sp.,0,0,0,0,0,0.014078558,0,0,0.074887668
+Eukaryota,TSAR,Stramenopiles,Gyrista,Bacillariophyceae,Cymbellales,Gomphonemataceae,Gomphonema,Gomphonema truncatum,0,0,0,0,0,0.225256934,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Bacillariophyceae,Eunotiales,Eunotiaceae,Eunotia,Eunotia sp.,0.028409091,0,0,0,0,0,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Bacillariophyceae,Fragilariales,Fragilariaceae,Fragilaria,Fragilaria nanana,0.056818182,0,0,0,0,0,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Bacillariophyceae,Fragilariales,Fragilariaceae,Fragilaria,Fragilaria rumpens,0.085227273,0,0,0,0,0.014078558,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Bacillariophyceae,Fragilariales,Fragilariaceae,Fragilaria,Fragilaria ulna,0,0.037707391,0,0,0,0,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Bacillariophyceae,Fragilariales,Fragilariaceae,Fragilaria,Fragilaria crotonensis,0,0,0,0,0,0.126707025,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Bacillariophyceae,Fragilariales,Fragilariaceae,Fragilaria,Fragilaria sp.,0,0,0,0,0,0.154864142,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Bacillariophyceae,Fragilariales,Fragilariaceae,Fragilaria,var. acus,0,0,0,0,0,0.014078558,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Bacillariophyceae,Fragilariales,Fragilariaceae,Synedra,Synedra sp.,0.028409091,0,0,0,0,0,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Bacillariophyceae,Licmophorales,Ulnariaceae,Tabularia,Tabularia fasciculata,0,0.037707391,0,0,0,0.183021259,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Bacillariophyceae,Licmophorales,Ulnariaceae,Ulnaria,Ulnaria ulna,0.028409091,0,0,0,0,0.014078558,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Bacillariophyceae,Licmophorales,Ulnariaceae,Ulnaria,Ulnaria acus,0,0.075414781,0,0,0,0.070392792,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Bacillariophyceae,Naviculales,Naviculaceae,Haslea,Haslea sp.,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,TSAR,Stramenopiles,Gyrista,Bacillariophyceae,Naviculales,Naviculaceae,Navicula,Navicula amphiceropsis,0.028409091,0,0,0,0,0,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Bacillariophyceae,Naviculales,Naviculaceae,Navicula,Navicula reinhardtii,0.085227273,0,0,0,0,0.014078558,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Bacillariophyceae,Naviculales,Naviculaceae,Navicula,Navicula sp.,0.056818182,0,0,0,0,0.056314233,0,0,0.049925112
+Eukaryota,TSAR,Stramenopiles,Gyrista,Bacillariophyceae,Naviculales,Naviculaceae,Navicula,Navicula atomus,0,0.037707391,0,0,0,0,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Bacillariophyceae,Naviculales,Naviculaceae,Navicula,Navicula radiosa,0,0.037707391,0,0,0,0,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Bacillariophyceae,Naviculales,Naviculaceae,Navicula,Navicula phyllepta,0,0,0,0,0,0.014078558,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Bacillariophyceae,Naviculales,Naviculaceae,Navicula,Navicula cryptocephala,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,TSAR,Stramenopiles,Gyrista,Bacillariophyceae,Naviculales,Naviculaceae,Pseudogomphonema,Pseudogomphonema sp.,0,0,0,0,0,0,0,0,0.274588118
+Eukaryota,TSAR,Stramenopiles,Gyrista,Bacillariophyceae,Naviculales,Naviculaceae,Seminavis,Seminavis robusta,0.085227273,0.150829563,0,0,0,0,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Bacillariophyceae,Naviculales,Pleurosigmataceae,Pleurosigma,Pleurosigma intermedium,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,TSAR,Stramenopiles,Gyrista,Bacillariophyceae,Naviculales,Sellaphoraceae,Eolimna,Eolimna minima,0,0,0,0,0,0,0,0,0.099850225
+Eukaryota,TSAR,Stramenopiles,Gyrista,Bacillariophyceae,Naviculales,Sellaphoraceae,Sellaphora,Sellaphora auldreekie,0,0,0,0,0,0,0,0,0.074887668
+Eukaryota,TSAR,Stramenopiles,Gyrista,Bacillariophyceae,Naviculales,Sellaphoraceae,Sellaphora,Sellaphora sp.,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,TSAR,Stramenopiles,Gyrista,Bacillariophyceae,Naviculales,Stauroneidaceae,Craticula,Craticula cuspidata,0,0,3.125,0,0,0,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Bacillariophyceae,Naviculales,Stauroneidaceae,Stauroneis,Stauroneis phoenicenteron,0.085227273,0,0,0,0,0,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Bacillariophyceae,Rhabdonematales,Tabellariaceae,Asterionella,Asterionella formosa,0,0,0,0,0,0.028157117,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Bacillariophyceae,Surirellales,Surirellaceae,Surirella,Surirella minuta,0.056818182,0,0,0,0,0,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Bacillariophyceae,Surirellales,Surirellaceae,Surirella,Surirella angusta,0,0.037707391,0,0,0,0,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Bacillariophyceae,Surirellales,Surirellaceae,Surirella,Surirella sp.,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,TSAR,Stramenopiles,Gyrista,Bacillariophyceae,Thalassiophysales,Catenulaceae,Amphora,Amphora sp.,0,0,0.78125,0,0,0,0,0,0.024962556
+Eukaryota,TSAR,Stramenopiles,Gyrista,Bolidophyceae,Parmales,Parmales env 2,Parmales env 2 X,X sp.,0,0.113122172,0,0,0,0,0,0.653594771,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Bolidophyceae,Parmales,Parmales X,Parmales XX,XX sp.,0,0.490196078,0,0,0,0.112628467,0,0,0.024962556
+Eukaryota,TSAR,Stramenopiles,Gyrista,Chrysophyceae,Apoikiales,Apoikiaceae,Apoikiaceae X,X sp.,0,0,0,0.187617261,0,0,1.785714286,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Chrysophyceae,Apoikiales,Apoikiaceae,Apoikiospumella,Apoikiospumella sp.,0,0,0.78125,0,0,0,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Chrysophyceae,Chromulinales,Chromulinaceae,Chromulinospumella,Chromulinospumella sphaerica,1.022727273,0,0,0,0,0,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Chrysophyceae,Chromulinales,Chromulinales X,Chromulinales XX,XX sp.,2.784090909,0.037707391,0,0,0,0.028157117,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Chrysophyceae,Chromulinales,Chrysosphaerellaceae,Chrysosphaerella,Chrysosphaerella coronacircumspina,0.255681818,0,0,0,0,0,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Chrysophyceae,Chromulinales,Chrysosphaerellaceae,Chrysosphaerella,Chrysosphaerella longispina,0.085227273,0,0,0,0,0,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Chrysophyceae,Chromulinales,Chrysosphaerellaceae,Chrysosphaerella,Chrysosphaerella sp.,0.113636364,0,0,0,0,0,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Chrysophyceae,Chrysophyceae Clade-EC2H,Chrysophyceae Clade-EC2H X,Chrysophyceae Clade-EC2H XX,XX sp.,0.056818182,0.075414781,0.78125,0.375234522,0,0.028157117,0,0.326797386,0.124812781
+Eukaryota,TSAR,Stramenopiles,Gyrista,Chrysophyceae,Chrysophyceae Cluster-II,Chrysophyceae Cluster-II X,Chrysophyceae Cluster-II XX,XX sp.,0.426136364,0,0,0,0,0,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Chrysophyceae,Chrysophyceae env clade-I,Chrysophyceae env clade-I X,Chrysophyceae env clade-I XX,XX sp.,0,4.826546003,0,0,0,0.070392792,0,0,6.590114828
+Eukaryota,TSAR,Stramenopiles,Gyrista,Chrysophyceae,Chrysophyceae env clade-II,Chrysophyceae env clade-II X,Chrysophyceae env clade-II XX,XX sp.,0,0.037707391,0,0,0,0,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Chrysophyceae,Chrysophyceae X,Chrysophyceae XX,Chrysophyceae XXX,XXX sp.,1.875,0.226244344,0.78125,0,0.714285714,0.028157117,0,2.941176471,0.274588118
+Eukaryota,TSAR,Stramenopiles,Gyrista,Chrysophyceae,Chrysosaccales,Chrysophyceae Clade-E,Chrysosaccales XXX,XXX sp.,0,0,0,0.375234522,0.714285714,0.014078558,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Chrysophyceae,Chrysosaccales,Chrysosaccaceae,Chromophyton,Chromophyton rosanoffii,0,1.319758673,0,0,0,0,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Chrysophyceae,Chrysosaccales,Chrysosaccaceae,Chromophyton,Chromophyton vischeri,0,0.075414781,0,0,0,0,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Chrysophyceae,Chrysosaccales,Chrysosaccaceae,Chrysosaccus,Chrysosaccus sp.,0.028409091,0,0,0,0,0,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Chrysophyceae,Hibberdiales,Hibberdiaceae,Chrysocapsa,Chrysocapsa vernalis,0,0.037707391,0,0,0,0,0,0,0.024962556
+Eukaryota,TSAR,Stramenopiles,Gyrista,Chrysophyceae,Hibberdiales,Hibberdiaceae,Naegeliella,Naegeliella flagellifera,0,0,0,71.85741088,0,0,1.19047619,0,0.099850225
+Eukaryota,TSAR,Stramenopiles,Gyrista,Chrysophyceae,Hydrurales,Hydruraceae,Phaeoplaca,Phaeoplaca thallosa,0,0.075414781,0,0,0,0,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Chrysophyceae,Hydrurales,Hydrurales X,Hydrurales XX,XX sp.,0,0.075414781,0,0,0,0,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Chrysophyceae,Ochromonadales,Ochromonadaceae,Chlorochromonas,Chlorochromonas sp.,0,0,0,0,0,0,0,0,0.049925112
+Eukaryota,TSAR,Stramenopiles,Gyrista,Chrysophyceae,Ochromonadales,Ochromonadaceae,Chrysolepidomonas,Chrysolepidomonas dendrolepidota,0,1.923076923,0,0,0,0,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Chrysophyceae,Ochromonadales,Ochromonadaceae,Dinobryon,Dinobryon divergens,0,0,0,0,0,0.028157117,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Chrysophyceae,Ochromonadales,Ochromonadaceae,Dinobryon,Dinobryon sp.,0,0,0,0,0,0.056314233,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Chrysophyceae,Ochromonadales,Ochromonadaceae,Dinobryon,divergens cluster1,0,0,0,0,0,0.225256934,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Chrysophyceae,Ochromonadales,Ochromonadaceae,Epipyxis,Epipyxis aurea,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,TSAR,Stramenopiles,Gyrista,Chrysophyceae,Ochromonadales,Ochromonadaceae,Epipyxis,Epipyxis sp.,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,TSAR,Stramenopiles,Gyrista,Chrysophyceae,Ochromonadales,Ochromonadaceae,Kephyrion,Kephyrion sp.,0.113636364,0,0,0,0,0,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Chrysophyceae,Ochromonadales,Ochromonadaceae,Melkoniana,Melkoniana sp.,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,TSAR,Stramenopiles,Gyrista,Chrysophyceae,Ochromonadales,Ochromonadaceae,Pedospumella,Pedospumella encystans,0,0,0,0,0,0,0,0,0.074887668
+Eukaryota,TSAR,Stramenopiles,Gyrista,Chrysophyceae,Ochromonadales,Ochromonadaceae,Poteriospumella,Poteriospumella lacustris,0.056818182,0,0,0,0,0.098549908,0,0,0.474288567
+Eukaryota,TSAR,Stramenopiles,Gyrista,Chrysophyceae,Ochromonadales,Ochromonadaceae,Poteriospumella,Poteriospumella sp.,0,0,0,0,0,0.028157117,0,0,0.124812781
+Eukaryota,TSAR,Stramenopiles,Gyrista,Chrysophyceae,Ochromonadales,Ochromonadaceae,Spumella,Spumella bureschii,0,0.037707391,0,0,0,0,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Chrysophyceae,Ochromonadales,Ochromonadaceae,Spumella,Spumella sp.,0,0.037707391,0,0,0,0.056314233,0,0,0.224663005
+Eukaryota,TSAR,Stramenopiles,Gyrista,Chrysophyceae,Ochromonadales,Ochromonadales clade-X,Ochromonadales clade-X X,X sp.,0,3.921568627,0,0,0,0.014078558,0,0,0.124812781
+Eukaryota,TSAR,Stramenopiles,Gyrista,Chrysophyceae,Ochromonadales,Ochromonadales clade-XI,Ochromonadales clade-XI X,X sp.,0,0,0,0,0,0.042235675,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Chrysophyceae,Ochromonadales,Ochromonadales clade-XII,Ochromonadales clade-XII X,X sp.,0,0,0,0,0,0,0,0,0.374438342
+Eukaryota,TSAR,Stramenopiles,Gyrista,Chrysophyceae,Ochromonadales,Ochromonadales clade-XIII,Ochromonadales clade-XIII X,X sp.,0,0,0,0,0,0,0,0,0.124812781
+Eukaryota,TSAR,Stramenopiles,Gyrista,Chrysophyceae,Ochromonadales,Ochromonadales X,Ochromonadales XX,XX sp.,0.113636364,0.829562594,4.6875,0.562851782,4.285714286,0.070392792,2.380952381,0.980392157,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Chrysophyceae,Paraphysomonadales,Lepidochromonadaceae,Lepidochromonas,Lepidochromonas sp.,0.170454545,0.075414781,0.78125,0,0.714285714,0,0,0,0.024962556
+Eukaryota,TSAR,Stramenopiles,Gyrista,Chrysophyceae,Paraphysomonadales,Paraphysomonadaceae,Paraphysomonas,Paraphysomonas sp.,0.397727273,0.037707391,0,0.187617261,0,0.014078558,0,0,3.270094858
+Eukaryota,TSAR,Stramenopiles,Gyrista,Chrysophyceae,Paraphysomonadales,Paraphysomonadaceae,Paraphysomonas,Paraphysomonas uniformis,0.284090909,0,6.25,0,0,0,0,0,0.149775337
+Eukaryota,TSAR,Stramenopiles,Gyrista,Chrysophyceae,Paraphysomonadales,Paraphysomonadaceae,Paraphysomonas,Paraphysomonas segmenta,0,0.037707391,0,0,0,0,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Chrysophyceae,Paraphysomonadales,Paraphysomonadaceae,Paraphysomonas,Paraphysomonas hebetispina,0,0,0,0,0,0,0.595238095,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Chrysophyceae,Paraphysomonadales,Paraphysomonadales X,Paraphysomonadales XX,XX sp.,0.625,0,0,0,0,0,0,0,0.099850225
+Eukaryota,TSAR,Stramenopiles,Gyrista,Chrysophyceae,Synurales,Synuraceae,Mallomonas,Mallomonas akrokomos,0.426136364,0.527903469,9.375,0,0,0.070392792,0,0,1.872191712
+Eukaryota,TSAR,Stramenopiles,Gyrista,Chrysophyceae,Synurales,Synuraceae,Mallomonas,Mallomonas heterospina,0.028409091,1.357466063,0,0,0,0,0,0,0.024962556
+Eukaryota,TSAR,Stramenopiles,Gyrista,Chrysophyceae,Synurales,Synuraceae,Mallomonas,Mallomonas intermedia,0.056818182,0,0,0,0,0,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Chrysophyceae,Synurales,Synuraceae,Mallomonas,Mallomonas striata,0.028409091,0,0,0,0,0,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Chrysophyceae,Synurales,Synuraceae,Mallomonas,Mallomonas tonsurata,0.028409091,0,0,0,0,0,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Chrysophyceae,Synurales,Synuraceae,Mallomonas,Mallomonas annulata,0,0.075414781,0,0,0,0,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Chrysophyceae,Synurales,Synuraceae,Mallomonas,Mallomonas caudata,0,0,0,0,0,0.028157117,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Chrysophyceae,Synurales,Synuraceae,Mallomonas,Mallomonas sp.,0,0,0,0,0,0.028157117,0,0,0.64902646
+Eukaryota,TSAR,Stramenopiles,Gyrista,Chrysophyceae,Synurales,Synuraceae,Mallomonas,Mallomonas corymbosa,0,0,0,0,0,0,0,0,1.023464803
+Eukaryota,TSAR,Stramenopiles,Gyrista,Chrysophyceae,Synurales,Synuraceae,Mallomonas,Mallomonas furtiva,0,0,0,0,0,0,0,0,0.449326011
+Eukaryota,TSAR,Stramenopiles,Gyrista,Chrysophyceae,Synurales,Synuraceae,Mallomonas,Mallomonas kalinae,0,0,0,0,0,0,0,0,0.149775337
+Eukaryota,TSAR,Stramenopiles,Gyrista,Chrysophyceae,Synurales,Synuraceae,Mallomonas,Mallomonas oviformis,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,TSAR,Stramenopiles,Gyrista,Chrysophyceae,Synurales,Synuraceae,Synura,Synura sp.,0,0.037707391,0,0,0,0,0,0,0.049925112
+Eukaryota,TSAR,Stramenopiles,Gyrista,Chrysophyceae,Synurales,Synuraceae,Synura,Synura spinosa,0,0.263951735,0,0,0,0,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Chrysophyceae,Synurales,Synuraceae,Synura,Synura petersenii,0,0,0,0,0,0,0,0,0.898652022
+Eukaryota,TSAR,Stramenopiles,Gyrista,Coscinodiscophyceae,Melosirales,Melosiraceae,Melosira,Melosira varians,0,0,0,0,0,0,0,0,0.524213679
+Eukaryota,TSAR,Stramenopiles,Gyrista,Diatomeae X,Diatomeae XX,Diatomeae XXX,Undatella,Undatella sp.,0,0,0,0,0,0,0,0,0.049925112
+Eukaryota,TSAR,Stramenopiles,Gyrista,Dictyochophyceae,Dictyochophyceae X,Pedinellales,Pedinellales X,X sp.,0,0.037707391,3.125,1.688555347,0,0,0,0.326797386,0.049925112
+Eukaryota,TSAR,Stramenopiles,Gyrista,Eustigmatophyceae,Eustigmatophyceae X,Eustigmatophyceae XX,Characiopsis,Characiopsis pernana,0.028409091,0,0,0,0,0,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Eustigmatophyceae,Eustigmatophyceae X,Eustigmatophyceae XX,Eustigmatophyceae XXX,XXX sp.,0.170454545,0.113122172,0,0,0,0,0,0,0.099850225
+Eukaryota,TSAR,Stramenopiles,Gyrista,Eustigmatophyceae,Eustigmatophyceae X,Eustigmatophyceae XX,Goniochloris,Goniochloris sculpta,0.056818182,0,0,0,0,0,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Eustigmatophyceae,Eustigmatophyceae X,Eustigmatophyceae XX,Monodus,Monodus subterraneus,0.170454545,0,0,0,0,0,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Eustigmatophyceae,Eustigmatophyceae X,Eustigmatophyceae XX,Nannochloropsis,Nannochloropsis granulata,0.085227273,0,0,0,0,0,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Gyrista X,Gyrista XX,MAST-2,MAST-2 X,X sp.,0.028409091,0,0,0,0,0,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Mediophyceae,Mediophyceae X,Mediophyceae XX,Mediophyceae XXX,XXX sp.,0.255681818,0,0,0,0,0.098549908,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Mediophyceae,Thalassiosirales,Stephanodiscaceae,Cyclotella,Cyclotella sp.,0,0,0,0,0.714285714,0,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Mediophyceae,Thalassiosirales,Stephanodiscaceae,Discostella,Discostella nipponica,0.028409091,0,0,0,0,0,0,0,0.049925112
+Eukaryota,TSAR,Stramenopiles,Gyrista,Mediophyceae,Thalassiosirales,Stephanodiscaceae,Discostella,Discostella sp.,0.113636364,0,0,0,0,0,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Mediophyceae,Thalassiosirales,Stephanodiscaceae,Stephanodiscus,Stephanodiscus hantzschii,0,0.037707391,0,0,0,0,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Mediophyceae,Thalassiosirales,Stephanodiscaceae,Stephanodiscus,Stephanodiscus niagarae,0,0,0,0,0,0.014078558,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Mediophyceae,Thalassiosirales,Thalassiosiraceae,Thalassiosira,Thalassiosira pseudonana,0.113636364,0,0,0,0,0,0,0,0.074887668
+Eukaryota,TSAR,Stramenopiles,Gyrista,Mediophyceae,Thalassiosirales,Thalassiosiraceae,Thalassiosira,Thalassiosira guillardii,0,0,0,0,0,0.070392792,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Mediophyceae,Thalassiosirales,Thalassiosiraceae,Thalassiosira,Thalassiosira sp.,0,0,0,0,0,0,0.595238095,0,0.024962556
+Eukaryota,TSAR,Stramenopiles,Gyrista,Mediophyceae,Thalassiosirales,Thalassiosiraceae,Thalassiosira,Thalassiosira rotula,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,TSAR,Stramenopiles,Gyrista,MOCH-3,MOCH-3 X,MOCH-3 XX,MOCH-3 XXX,XXX sp.,0.198863636,0,0,0,0,0,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Peronosporomycetes,Peronosporomycetes X,Haliphthorales,Haliphthoros,Haliphthoros sp.,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,TSAR,Stramenopiles,Gyrista,Peronosporomycetes,Peronosporomycetes X,Haptoglossales,Haptoglossa,Haptoglossa sp.,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,TSAR,Stramenopiles,Gyrista,Peronosporomycetes,Peronosporomycetes X,Leptomitales,Apodachlya,Apodachlya brachynema,0,0,0,0,0,0.042235675,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Peronosporomycetes,Peronosporomycetes X,Leptomitales,Leptomitales X,X sp.,0.085227273,0,0,0,0,0,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Peronosporomycetes,Peronosporomycetes X,Peronosporales,Lagenidium,Lagenidium caudatum,0.227272727,0.075414781,0,0,0,0.014078558,0,0,0.274588118
+Eukaryota,TSAR,Stramenopiles,Gyrista,Peronosporomycetes,Peronosporomycetes X,Peronosporales,Lagenidium,Lagenidium giganteum,0.255681818,0,0,0,0,0,0,0,0.748876685
+Eukaryota,TSAR,Stramenopiles,Gyrista,Peronosporomycetes,Peronosporomycetes X,Peronosporales,Lagenidium,Lagenidium sp.,0.426136364,0,0,0,0,0.028157117,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Peronosporomycetes,Peronosporomycetes X,Peronosporales,Lagenidium,Lagenidium thermophilum,0.568181818,0.904977376,0,0,0,0.028157117,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Peronosporomycetes,Peronosporomycetes X,Peronosporales,Myzocytiopsis,Myzocytiopsis intermedia,0.085227273,0,0,0,0,0.014078558,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Peronosporomycetes,Peronosporomycetes X,Peronosporales,Myzocytiopsis,Myzocytiopsis sp.,0,0,0,0,0,0.042235675,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Peronosporomycetes,Peronosporomycetes X,Peronosporales,Ovatisporangium,Ovatisporangium citrinum,0,0,0,0,0,0,0,0,0.049925112
+Eukaryota,TSAR,Stramenopiles,Gyrista,Peronosporomycetes,Peronosporomycetes X,Peronosporales,Peronosporales X,X sp.,0.767045455,2.224736048,0,0.562851782,0,1.084048993,0,0,0.024962556
+Eukaryota,TSAR,Stramenopiles,Gyrista,Peronosporomycetes,Peronosporomycetes X,Peronosporales,Phytophthora,Phytophthora austrocedri,0,0.037707391,0,0,0,0,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Peronosporomycetes,Peronosporomycetes X,Peronosporales,Phytophthora,Phytophthora colocasiae,0,0.037707391,0,0,0,0,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Peronosporomycetes,Peronosporomycetes X,Peronosporales,Phytophthora,Phytophthora megasperma,0,0.037707391,0,0,0,0,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Peronosporomycetes,Peronosporomycetes X,Peronosporales,Phytophthora,Phytophthora sp.,0,0.075414781,0,0,0,0,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Peronosporomycetes,Peronosporomycetes X,Peronosporales,Phytophthora,Phytophthora cactorum,0,0,0,0,0,0.014078558,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Peronosporomycetes,Peronosporomycetes X,Peronosporales,Phytophthora,Phytophthora kelmanii,0,0,0,0,0,0.014078558,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Peronosporomycetes,Peronosporomycetes X,Peronosporales,Phytophthora,Phytophthora undulata,0,0,0,0,0,0.042235675,0,0,0.174737893
+Eukaryota,TSAR,Stramenopiles,Gyrista,Peronosporomycetes,Peronosporomycetes X,Peronosporales,Phytophthora,Phytophthora capsici,0,0,0,0,0,0,0,0,0.049925112
+Eukaryota,TSAR,Stramenopiles,Gyrista,Peronosporomycetes,Peronosporomycetes X,Peronosporales,Phytophthora,Phytophthora infestans,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,TSAR,Stramenopiles,Gyrista,Peronosporomycetes,Peronosporomycetes X,Peronosporales,Phytophthora,Phytophthora nicotianae,0,0,0,0,0,0,0,0,0.32451323
+Eukaryota,TSAR,Stramenopiles,Gyrista,Peronosporomycetes,Peronosporomycetes X,Peronosporales,Phytophthora,Phytophthora palmivora,0,0,0,0,0,0,0,0,0.149775337
+Eukaryota,TSAR,Stramenopiles,Gyrista,Peronosporomycetes,Peronosporomycetes X,Peronosporales,Phytopythium,Phytopythium delawarense,0.028409091,0,0,0.187617261,0,0.042235675,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Peronosporomycetes,Peronosporomycetes X,Peronosporales,Phytopythium,Phytopythium boreale,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,TSAR,Stramenopiles,Gyrista,Peronosporomycetes,Peronosporomycetes X,Peronosporales,Phytopythium,Phytopythium carbonicum,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,TSAR,Stramenopiles,Gyrista,Peronosporomycetes,Peronosporomycetes X,Peronosporales,Phytopythium,Phytopythium oedochilum,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,TSAR,Stramenopiles,Gyrista,Peronosporomycetes,Peronosporomycetes X,Peronosporales,Phytopythium,Phytopythium sindhum,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,TSAR,Stramenopiles,Gyrista,Peronosporomycetes,Peronosporomycetes X,Peronosporales,Phytopythium,Phytopythium sp.,0,0,0,0,0,0,0,0,0.099850225
+Eukaryota,TSAR,Stramenopiles,Gyrista,Peronosporomycetes,Peronosporomycetes X,Peronosporales,Phytopythium,Phytopythium vexans,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,TSAR,Stramenopiles,Gyrista,Peronosporomycetes,Peronosporomycetes X,Peronosporales,Pseudoperonospora,Pseudoperonospora cubensis,0,0,0,0,0,0,0,0,0.049925112
+Eukaryota,TSAR,Stramenopiles,Gyrista,Peronosporomycetes,Peronosporomycetes X,Peronosporales,Pythiaceae,Pythiaceae sp.,0,0,0,0,0,0,0,0,0.399400899
+Eukaryota,TSAR,Stramenopiles,Gyrista,Peronosporomycetes,Peronosporomycetes X,Peronosporales,Pythium,Pythium adhaerens,0.142045455,0,0,0,0,0.070392792,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Peronosporomycetes,Peronosporomycetes X,Peronosporales,Pythium,Pythium oligandrum,0.028409091,0,0,0,0,0,0,0,0.124812781
+Eukaryota,TSAR,Stramenopiles,Gyrista,Peronosporomycetes,Peronosporomycetes X,Peronosporales,Pythium,Pythium porphyrae,0.028409091,0.037707391,0,0,0,0.014078558,0,0,0.024962556
+Eukaryota,TSAR,Stramenopiles,Gyrista,Peronosporomycetes,Peronosporomycetes X,Peronosporales,Pythium,Pythium monospermum,0,0.037707391,0,0,0,0,0,0,0.024962556
+Eukaryota,TSAR,Stramenopiles,Gyrista,Peronosporomycetes,Peronosporomycetes X,Peronosporales,Pythium,Pythium rostratum,0,0.037707391,0,0,0,0,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Peronosporomycetes,Peronosporomycetes X,Peronosporales,Pythium,Pythium sp.,0,0.075414781,0,0,0,1.464170069,0,0,0.32451323
+Eukaryota,TSAR,Stramenopiles,Gyrista,Peronosporomycetes,Peronosporomycetes X,Peronosporales,Pythium,Pythium chamaihyphon,0,0,0,0,0,0.014078558,0,0,0.024962556
+Eukaryota,TSAR,Stramenopiles,Gyrista,Peronosporomycetes,Peronosporomycetes X,Peronosporales,Pythium,Pythium conidiophorum,0,0,0,0,0,0.014078558,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Peronosporomycetes,Peronosporomycetes X,Peronosporales,Pythium,Pythium deliense,0,0,0,0,0,0.028157117,0,0,0.049925112
+Eukaryota,TSAR,Stramenopiles,Gyrista,Peronosporomycetes,Peronosporomycetes X,Peronosporales,Pythium,Pythium dissimile,0,0,0,0,0,0.028157117,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Peronosporomycetes,Peronosporomycetes X,Peronosporales,Pythium,Pythium helicandrum,0,0,0,0,0,0.014078558,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Peronosporomycetes,Peronosporomycetes X,Peronosporales,Pythium,Pythium kashmirense,0,0,0,0,0,0.028157117,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Peronosporomycetes,Peronosporomycetes X,Peronosporales,Pythium,Pythium senticosum,0,0,0,0,0,0.126707025,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Peronosporomycetes,Peronosporomycetes X,Peronosporales,Pythium,Pythium amasculinum,0,0,0,0,0,0,0,0,0.124812781
+Eukaryota,TSAR,Stramenopiles,Gyrista,Peronosporomycetes,Peronosporomycetes X,Peronosporales,Pythium,Pythium apleroticum,0,0,0,0,0,0,0,0,0.399400899
+Eukaryota,TSAR,Stramenopiles,Gyrista,Peronosporomycetes,Peronosporomycetes X,Peronosporales,Pythium,Pythium capillosum,0,0,0,0,0,0,0,0,0.149775337
+Eukaryota,TSAR,Stramenopiles,Gyrista,Peronosporomycetes,Peronosporomycetes X,Peronosporales,Pythium,Pythium dissotocum,0,0,0,0,0,0,0,0,0.099850225
+Eukaryota,TSAR,Stramenopiles,Gyrista,Peronosporomycetes,Peronosporomycetes X,Peronosporales,Pythium,Pythium heterothallicum,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,TSAR,Stramenopiles,Gyrista,Peronosporomycetes,Peronosporomycetes X,Peronosporales,Pythium,Pythium inflatum,0,0,0,0,0,0,0,0,0.074887668
+Eukaryota,TSAR,Stramenopiles,Gyrista,Peronosporomycetes,Peronosporomycetes X,Peronosporales,Pythium,Pythium insidiosum,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,TSAR,Stramenopiles,Gyrista,Peronosporomycetes,Peronosporomycetes X,Peronosporales,Pythium,Pythium perplexum,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,TSAR,Stramenopiles,Gyrista,Peronosporomycetes,Peronosporomycetes X,Peronosporales,Pythium,Pythium prolatum,0,0,0,0,0,0,0,0,0.174737893
+Eukaryota,TSAR,Stramenopiles,Gyrista,Peronosporomycetes,Peronosporomycetes X,Peronosporales,Pythium,Pythium salpingophorum,0,0,0,0,0,0,0,0,0.049925112
+Eukaryota,TSAR,Stramenopiles,Gyrista,Peronosporomycetes,Peronosporomycetes X,Peronosporales,Pythium,Pythium torulosum,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,TSAR,Stramenopiles,Gyrista,Peronosporomycetes,Peronosporomycetes X,Peronosporales,Pythium,Pythium uncinulatum,0,0,0,0,0,0,0,0,0.024962556
+Eukaryota,TSAR,Stramenopiles,Gyrista,Peronosporomycetes,Peronosporomycetes X,Peronosporales,Pythium,Pythium undulatum,0,0,0,0,0,0,0,0,0.049925112
+Eukaryota,TSAR,Stramenopiles,Gyrista,Peronosporomycetes,Peronosporomycetes X,Peronosporomycetes XX,Albugo,Albugo candida,0,0,0,0,0,0,0,0,0.299550674
+Eukaryota,TSAR,Stramenopiles,Gyrista,Peronosporomycetes,Peronosporomycetes X,Peronosporomycetes XX,Chlamydomyzium,Chlamydomyzium sp.,0,0,0,0,0,0.028157117,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Peronosporomycetes,Peronosporomycetes X,Peronosporomycetes XX,Peronosporomycetes XXX,XXX sp.,0,2.224736048,0,0.187617261,0,0.028157117,0.595238095,0,0.149775337
+Eukaryota,TSAR,Stramenopiles,Gyrista,Peronosporomycetes,Peronosporomycetes X,Saprolegniales,Achlya,Achlya bonariensis,0,0,0,0,0,0.014078558,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Peronosporomycetes,Peronosporomycetes X,Saprolegniales,Aphanomyces,Aphanomyces repetans,0.085227273,0.075414781,0,0,0,0,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Peronosporomycetes,Peronosporomycetes X,Saprolegniales,Aphanomyces,Aphanomyces sp.,0,0.414781297,0,0,0,0.014078558,0,0,0.149775337
+Eukaryota,TSAR,Stramenopiles,Gyrista,Peronosporomycetes,Peronosporomycetes X,Saprolegniales,Aphanomyces,Aphanomyces astaci,0,0,0,0,0,0,0,0,0.673989016
+Eukaryota,TSAR,Stramenopiles,Gyrista,Peronosporomycetes,Peronosporomycetes X,Saprolegniales,Aphanomyces,Aphanomyces invadans,0,0,0,0,0,0,0,0,0.32451323
+Eukaryota,TSAR,Stramenopiles,Gyrista,Peronosporomycetes,Peronosporomycetes X,Saprolegniales,Saprolegnia,Saprolegnia sp.,0,0,0,0,0,0.070392792,0,0,0.049925112
+Eukaryota,TSAR,Stramenopiles,Gyrista,Peronosporomycetes,Peronosporomycetes X,Saprolegniales,Saprolegnia,Saprolegnia parasitica,0,0,0,0,0,0,0,0,0.099850225
+Eukaryota,TSAR,Stramenopiles,Gyrista,Pirsoniales,Pirsoniales X,Pirsoniales XX,Pirsonia Clade  XXX,XXX sp.,0.056818182,0,0,0,0.714285714,0.014078558,0,0.653594771,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Raphidophyceae,Raphidophyceae X,Raphidophyceae XX,Vacuolaria,Vacuolaria virescens,0,0,0,0,0,0,0,0,0.049925112
+Eukaryota,TSAR,Stramenopiles,Gyrista,Synchromophyceae,Synchromophyceae X,Synchromophyceae XX,Synchromophyceae XXX,XXX sp.,0,0.226244344,0,0,0,0,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Xanthophyceae,Xanthophyceae X,Xanthophyceae XX,Pleurochloris,Pleurochloris meiringensis,0.028409091,0,0,0,0,0,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Xanthophyceae,Xanthophyceae X,Xanthophyceae XX,Tribonema,Tribonema intermixum,0,0.113122172,0,0,0,0,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Xanthophyceae,Xanthophyceae X,Xanthophyceae XX,Tribonema,Tribonema minus,0,0,0,0,0,0.295649725,0,0,0
+Eukaryota,TSAR,Stramenopiles,Gyrista,Xanthophyceae,Xanthophyceae X,Xanthophyceae XX,Xanthophyceae XXX,XXX sp.,0,0.037707391,0,0,0,0,0,0,0
